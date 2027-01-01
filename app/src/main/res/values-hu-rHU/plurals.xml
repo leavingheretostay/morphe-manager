@@ -126,7 +126,7 @@
         <item quantity="other">%s alkalmazást figyelmeztetésekkel módosították</item>
     </plurals>
     <plurals name="batch_patch_left_out_count">
-        <item quantity="one">%s alkalmazás ki lesz hagyva, amíg nincs olyan APK-ja, amelyből patchelhető</item>
+        <item quantity="one">%s alkalmazás ki lesz hagyva, amíg nincs olyan APK-ja, amelyből módosítható</item>
         <item quantity="other">%s alkalmazás ki lesz hagyva, amíg nincs olyan APK-juk, amelyből patchelhető</item>
     </plurals>
     <plurals name="batch_queue_pending_count">

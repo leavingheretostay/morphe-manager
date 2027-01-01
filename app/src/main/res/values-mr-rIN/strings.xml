@@ -1278,7 +1278,7 @@ morphe_header_custom_dark.png
     <!-- Settings - System Tab - Import and Export Section -->
     <string name="settings_system_signing_key">स्वाक्षरी की</string>
     <string name="settings_system_signing_key_description">पॅच केलेल्या ॲप्सवर स्वाक्षरी करणाऱ्या की चा बॅकअप घेते किंवा रिस्टोअर करते</string>
-    <string name="settings_system_signing_key_dialog_description">Morphe पॅच करत असलेल्या प्रत्येक अॅपवर या कीने स्वाक्षरी केली जाते. एक प्रत ठेवा: त्याशिवाय, पॅच केलेले अॅप्स फक्त अनइंस्टॉल केल्यानंतरच अपडेट करता येतात</string>
+    <string name="settings_system_signing_key_dialog_description">Morphe पॅच करत असलेला प्रत्येक ॲप या कीने साईन केला जातो. एक प्रत ठेवा: त्याशिवाय, पॅच केलेले ॲप्स फक्त अनइंस्टॉल केल्यानंतरच अपडेट करता येतात</string>
     <string name="settings_system_signing_key_missing">Morphe तुमच्या पहिल्या पॅचसह एक तयार करते</string>
     <string name="settings_system_signing_key_created">%s रोजी तयार केली</string>
     <string name="settings_system_signing_key_fingerprint">SHA-256 फिंगरप्रिंट</string>

@@ -52,7 +52,7 @@
         <item quantity="other">Fontes de patch para %s apps</item>
     </plurals>
     <plurals name="home_apk_availability_hidden_sources">
-        <item quantity="one">A fonte %s está oculta para este aplicativo. Selecione o aplicativo na guia Aplicativos e abra Fontes de patch para restaurá-la</item>
+        <item quantity="one">%s fonte está oculta para esta aplicação. Selecione a aplicação no separador Aplicações e abra Fontes de patch para a restaurar</item>
         <item quantity="other">As fontes %s estão ocultas para este aplicativo. Selecione o aplicativo na guia Aplicativos e abra Correção de fontes para restaurá-las</item>
     </plurals>
     <plurals name="expert_mode_other_versions_notice">

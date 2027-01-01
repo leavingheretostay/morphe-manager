@@ -650,7 +650,7 @@ Den patchede appen vil ikke installeres her. Velg i stedet en APK bygget for den
     <string name="root_pre_patch_installer_description">Enheten din har root-tilgang. Velg om denne appen skal patches for root-montering eller standardinstallasjon</string>
     <string name="root_pre_patch_installer_mount_title">Root-monteringsmodus</string>
     <string name="root_pre_patch_installer_mount_description">Patches for root-montering og monterer deretter APK-en over den tilsvarende standardappen. Ingen GmsCore nødvendig</string>
-    <string name="root_mount_module_unmount_warning">Hvis KernelSU har \"Slett moduler som standard\" slått på, åpne KernelSU &gt; Superuser &gt; appen du monterte &gt; Profil &gt; Egendefinert og slå av \"Slett moduler\". Ellers kan den monterte patchede APK-en kanskje ikke tre i kraft, selv om Morphe viser at den er montert</string>
+    <string name="root_mount_module_unmount_warning">Hvis KernelSU har \"Avmonter moduler som standard\" slått på, åpne KernelSU &gt; Superuser &gt; appen du monterte &gt; Profil &gt; Egendefinert og slå av \"Avmonter moduler\". Ellers kan den monterte patchede APK-en kanskje ikke tre i kraft, selv om Morphe viser at den er montert</string>
     <string name="root_pre_patch_installer_standard_title">Standard installasjonsmodus</string>
     <string name="root_pre_patch_installer_standard_description">Installerer som en vanlig APK med GmsCore-støtte. Dine installasjonsinnstillinger brukes etter installasjonen.</string>
     <!-- "%1$s" is where the setting is, such as "Settings > Installation > Patch mode", built from the names on those screens. "%2$s" is the option it is set to, such as "Ask every time". -->
@@ -1278,7 +1278,7 @@ Detaljer: %2$s"</string>
     <string name="settings_system_notifications_ringtone_picker_title">Velg en tone</string>
     <!-- Settings - System Tab - Import and Export Section -->
     <string name="settings_system_signing_key">Signeringsnøkkel</string>
-    <string name="settings_system_signing_key_description">Sikkerhetskopierer eller gjenoppretter nøkkelen som signerer patched apper</string>
+    <string name="settings_system_signing_key_description">Sikkerhetskopierer eller gjenoppretter nøkkelen som signerer patchede apper</string>
     <string name="settings_system_signing_key_dialog_description">Hver app Morphe patcher er signert med denne nøkkelen. Ta vare på en kopi: uten den kan patchede apper bare oppdateres etter at de er avinstallert.</string>
     <string name="settings_system_signing_key_missing">Morphe lager en med din første patch.</string>
     <string name="settings_system_signing_key_created">Opprettet %s</string>

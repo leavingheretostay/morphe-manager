@@ -923,7 +923,7 @@ Odinstalace trvale smaže všechna data aplikace"</string>
     <string name="settings_appearance_glass_solid">Plné</string>
     <string name="settings_appearance_glass_solid_description">Skryje obsah, který přejde pod záhlavami, lištami a panely</string>
     <!-- Glass that blurs what is behind it -->
-    <string name="settings_appearance_glass_frosted">Mražené</string>
+    <string name="settings_appearance_glass_frosted">Matné</string>
     <!-- Clear glass that bends what is behind it at its edges, like a drop of water -->
     <string name="settings_appearance_glass_liquid">Tekuté</string>
     <string name="settings_appearance_glass_liquid_description">Zakřivuje obsah, který přejde pod záhlavami, lištami a panely jako čočka</string>

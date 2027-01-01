@@ -110,7 +110,7 @@
     <!-- %s is the name of the category -->
     <string name="home_category_delete_title">%s o\'chirilsinmi?</string>
     <!-- %s is the name of the category the apps fall back to -->
-    <string name="home_category_delete_moves_apps">Uning ilovalari &lt;b&gt;%s&lt;/b&gt; bo\'lib qaytadi</string>
+    <string name="home_category_delete_moves_apps">Uning ilovalari &lt;b&gt;%s&lt;/b&gt; ga qaytariladi</string>
     <string name="home_category_actions_unavailable">Ushbu kategoriya uchun harakatlar mavjud emas</string>
     <!-- Home Screen - Home Greetings -->
     <string name="home_greeting_1">Qaysi ilovani patch qilmoqchisiz?</string>
@@ -800,7 +800,7 @@ O‘chirish barcha ilova ma'lumotlarini butunlay o‘chirib tashlaydi"</string>
     <string name="patcher_message_16">Raqamli limon sharbatidan quvvatni siqib chiqaryapmiz… 🍋</string>
     <string name="patcher_message_17">Ilovingizni yangi, yaxshiroq o‘ziga moslashishga undayapmiz… 🌱</string>
     <!-- Quantum physics (box emoji is a reference to Schrödinger's cat). -->
-    <string name="patcher_message_18">Ilovaning superpozitsiyasini yamoqlanmagandan patchlanganiga o‘zgartiryapmiz… 📦⚛️</string>
+    <string name="patcher_message_18">Ilovaning holatini patchlanmagandan patchlanganiga o‘zgartiryapmiz… 📦⚛️</string>
     <!-- Throw away reference to a Saturday Night Live sketch. "fever" means sickness or the flu. "prescription" means medical treatment or can be translated from "cure" -->
     <string name="patcher_message_19">Ilovingizda isitma bor, yagona dori – ko‘proq patchlar… 🩺🔔</string>
     <string name="patcher_message_20">Keraksiz narsalarni olib tashlamoqdamiz. Iltimos, kuting… 🗑️</string>
@@ -921,12 +921,12 @@ O‘chirish barcha ilova ma'lumotlarini butunlay o‘chirib tashlaydi"</string>
     <string name="settings_appearance_glass">Shisha uslubi</string>
     <string name="settings_appearance_blur">Xiralashtirish</string>
     <string name="settings_appearance_glass_solid">Yaxlit</string>
-    <string name="settings_appearance_glass_solid_description">Sarlavhalar, barlar va panellar ostida aylanadigan narsalarni yashiradi</string>
+    <string name="settings_appearance_glass_solid_description">Sarlavhalar, barlar va panellar ostida suriladigan narsalarni yashiradi</string>
     <!-- Glass that blurs what is behind it -->
     <string name="settings_appearance_glass_frosted">Xira</string>
     <!-- Clear glass that bends what is behind it at its edges, like a drop of water -->
     <string name="settings_appearance_glass_liquid">Suyuq</string>
-    <string name="settings_appearance_glass_liquid_description">Sarlavhalar, barlar va panellar ostida aylanadigan narsalarni linza kabi egadi</string>
+    <string name="settings_appearance_glass_liquid_description">Sarlavhalar, barlar va panellar ostida suriladigan narsalarni linza kabi egadi</string>
     <string name="settings_appearance_blur_description">Sarlavhalar, barlar va panellar ostida aylanadigan narsalarni xiralashtiradi.</string>
     <!-- Settings - Appearance Tab - Language Selector -->
     <string name="settings_appearance_app_language">Ilova tili</string>

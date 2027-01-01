@@ -166,7 +166,7 @@
     <string name="home_greeting_winter_2">Թող ձյուն թափի, թող փեթչեր լինեն</string>
     <string name="home_greeting_winter_3">Նոր տարի, նոր փեթչեր</string>
     <!-- Pun on "Dashing through the snow", the opening line of "Jingle Bells" -->
-    <string name="home_greeting_winter_4">Փեթչինգ ձյան միջով</string>
+    <string name="home_greeting_winter_4">Պատչավորում ձյան միջով</string>
     <!-- New Year greetings, shown instead of the ones above on December 31 and January 1 -->
     <string name="home_greeting_new_year_1">Շնորհավոր Նոր տարի:</string>
     <string name="home_greeting_new_year_2">Սպասում ենք թարմ փեթչերին</string>
@@ -791,7 +791,7 @@
     <string name="patcher_message_9">Ուղղվում են չպատչված հավելվածի սխալները… 🪲</string>
     <string name="patcher_message_10">Լավ թարմացումները արժեն սպասելը… ⏳</string>
     <string name="patcher_message_11">Հղկում ենք պիքսելները, մինչև փայլեն… 💎</string>
-    <string name="patcher_message_12">Խնդրում ենք մնալ նստած, մինչև կապիտանը անջատի \"Թարմացումը ընթացքի մեջ է\" նշանը… 💺✈️</string>
+    <string name="patcher_message_12">Խնդրում ենք մնալ նստած, մինչև կապիտանը անջատի \"Պատչավորումը ընթացքի մեջ է\" նշանը… 💺✈️</string>
     <string name="patcher_message_13">Պատրաստում ենք ձեր թարմացված հավելվածը՝ տաք ու թարմ… 🍳</string>
     <!-- "bytecode" can be translated from "the app code" -->
     <string name="patcher_message_14">Քաղաքավարի բանակցում ենք հավելվածի կոդի հետ… 🤝</string>
@@ -926,7 +926,7 @@
     <string name="settings_appearance_glass_frosted">Մշուշոտ</string>
     <!-- Clear glass that bends what is behind it at its edges, like a drop of water -->
     <string name="settings_appearance_glass_liquid">Հեղուկ</string>
-    <string name="settings_appearance_glass_liquid_description">Ծռնկում է այն ամենը, ինչը սահում է վերնագրերի, գործիքագոտիների և վահանակների տակ՝ ինչպես ոսպնյակը</string>
+    <string name="settings_appearance_glass_liquid_description">Ծռում է այն ամենը, ինչը սահում է վերնագրերի, գործիքագոտիների և վահանակների տակ՝ ինչպես ոսպնյակը</string>
     <string name="settings_appearance_blur_description">Մշուշում է այն ամենը, ինչը սահում է վերնագրերի, գործիքագոտիների և վահանակների տակ</string>
     <!-- Settings - Appearance Tab - Language Selector -->
     <string name="settings_appearance_app_language">Հավելվածի լեզուն</string>
@@ -1444,7 +1444,7 @@ morphe_header_custom_dark.png
     <string name="settings_system_apk_download_helper_auto_batch">Ավտոմատ ներբեռնել APK-ները խմբով</string>
     <string name="settings_system_apk_download_helper_auto_batch_description">Ստուգում է հերթի բոլոր հավելվածները՝ իրենց փաթեթների կողմից աջակցվող նորագույն տարբերակի համար, և ներբեռնում է այն առաջին վստահ օգնականի միջոցով, երբ այն բացակայում է կամ հնացած է</string>
     <string name="settings_system_apk_download_helper_auto_unverifiable">Ավտոմատ ներբեռնել չվերիֆիկացված APK-ները</string>
-    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Ներբեռնում է նաև այն APK-ները, որոնց ստորագրությունը Morphe-ը չի կարող ստուգել, Ուստի փոփոխված ֆայլը չի հայտնաբերվի</string>
+    <string name="settings_system_apk_download_helper_auto_unverifiable_description">Ներբեռնում է նաև այն APK-ները, որոնց ստորագրությունը Morphe-ը չի կարող ստուգել, ուստի փոփոխված ֆայլը չի հայտնաբերվի</string>
     <!-- File Picker -->
     <string name="file_picker_no_files">Այստեղ ֆայլեր չկան</string>
     <string name="file_picker_read_error">Չի հաջողվում կարդալ այս թղթապանակը</string>
@@ -1712,7 +1712,7 @@ morphe_header_custom_dark.png
     <string name="onboarding_signing_key_desc">Պահպանեք այն բանալին, որով ստորագրվում են ձեր փոփոխված հավելվածները: Առանց դրա դրանք կարող են թարմացվել միայն վերատեղադրումից հետո</string>
     <string name="onboarding_swipe_title">Սահելու ժեստեր</string>
     <string name="onboarding_swipe_desc">Սահեցրեք հավելվածի քարտը դեպի աջ՝ հասանելի փաթեթները տեսնելու համար: Սահեցրեք դեպի ձախ՝ քարտը գլխավոր էկրանից թաքցնելու համար</string>
-    <string name="onboarding_swipe_custom_desc">Սլայդ հավելվածի քարտը արագ գործողությունների համար: Ընտրեք, թե ինչ է անում յուրաքանչյուր ուղղությունը «Կարգավորումներ» բաժնի «Արտաքին տեսք»բաժնում</string>
+    <string name="onboarding_swipe_custom_desc">Սահեցրեք հավելվածի քարտը արագ գործողությունների համար: Ընտրեք, թե ինչ է անում յուրաքանչյուր ուղղությունը «Կարգավորումներ» բաժնի «Արտաքին տեսք» բաժնում</string>
     <string name="onboarding_settings_desc">Անհատականացրեք Morphe-ը՝ արտաքին տեսքը, ընդլայնված կարգավորումները և համակարգային գործիքները</string>
     <string name="onboarding_sources_patches_desc">Հպեք՝ այս աղբյուրից հասանելի բոլոր թարմացումները տեսնելու համար</string>
     <string name="onboarding_sources_version_desc">Հպեք տարբերակին՝ այս աղբյուրի փոփոխությունների ամբողջական ցանկը տեսնելու համար</string>

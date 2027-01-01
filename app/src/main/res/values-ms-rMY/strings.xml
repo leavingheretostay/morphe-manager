@@ -36,7 +36,7 @@
     <string name="android_11_bug_dialog_title">Pepijat Android 11</string>
     <string name="android_11_bug_dialog_description">Kebenaran pemasangan aplikasi mesti diberikan lebih awal untuk mengelakkan pepijat dalam sistem Android 11 yang akan menjejaskan pengalaman pengguna secara negatif</string>
     <string name="deep_link_add_source_title">Tambah sumber</string>
-    <string name="deep_link_add_source_message">Adakah anda mahu tambahkan sumber tampalan ini ke Morphe</string>
+    <string name="deep_link_add_source_message">Adakah anda mahu menambah sumber tampalan ini ke Morphe?</string>
     <string name="deep_link_add_source_warning">Hanya tambahkan sumber yang anda percayai</string>
     <!-- Shown under the app a link was opened for -->
     <string name="deep_link_add_source_only_app">Hanya aplikasi ini ditambah. Anda boleh menambah aplikasi lain daripada senarai aplikasi sumber</string>

@@ -7,7 +7,7 @@
     <string name="home_unpatched_version_installed">Zainstalowano niezmodyfikowaną wersję</string>
     <string name="home_app_status_newer_version">Zaktualizuj do %s</string>
     <string name="home_app_status_newer_patches">Nowe modyfikacje</string>
-    <string name="home_app_status_mount_hidden">Patch ukryty przed aplikacją</string>
+    <string name="home_app_status_mount_hidden">Modyfikacja ukryta przed aplikacją</string>
     <!-- Mark on the card of an app built for a device other than a phone -->
     <string name="form_factor_tv">Telewizor</string>
     <!-- Named beside the other marks when one app has a build for a phone and for another device -->
@@ -618,8 +618,8 @@ Zmodyfikowana aplikacja nie zainstaluje się tutaj. Wybierz zamiast tego plik AP
     <string name="home_app_info_not_patched_description">Wersja bez modyfikacji zastąpiła tę zmodyfikowaną przez Morphe. Zmodyfikuj ją ponownie, aby je przywrócić</string>
     <string name="home_app_info_mount_replaced_description">Inna wersja zastąpiła zamontowaną aplikację, dlatego modyfikacja przestała działać. Użycie opcji Przywróć przywraca zmodyfikowaną wersję</string>
     <string name="home_app_info_mount_replaced_by_play_store_description">Sklep Play zaktualizował zamontowaną aplikację, dlatego modyfikacja przestała działać. Użycie opcji Przywróć przywraca zmodyfikowaną wersję. Wyłącz dla niej automatyczne aktualizacje w Sklepie Play, aby zachować modyfikację</string>
-    <string name="home_app_info_mount_hidden">Aplikacja jest zamontowana, ale uruchamia się bez patcha, ponieważ nie widzi punktu montowania. Zrestartuj aplikację. Jeśli problem nadal występuje, wyłącz odmontowywanie modułu lub jego ukrywanie w menedżerze roota</string>
-    <string name="home_app_info_mount_hidden_by_nomount">Aplikacja jest zamontowana, ale otwiera się bez patcha, ponieważ znajduje się na liście wykluczeń NoMount. Usuń ją z listy, a następnie zrestartuj aplikację</string>
+    <string name="home_app_info_mount_hidden">Aplikacja jest zamontowana, ale uruchamia się bez modyfikacji, ponieważ nie widzi montowania. Uruchom aplikację ponownie. Jeśli problem nie ustąpi, wyłącz dla niej odmontowywanie lub ukrywanie modułów w menedżerze roota</string>
+    <string name="home_app_info_mount_hidden_by_nomount">Aplikacja jest zamontowana, ale otwiera się bez modyfikacji, ponieważ znajduje się na liście wykluczeń NoMount. Usuń ją z listy, a następnie uruchom aplikację ponownie</string>
     <string name="app_links_title">Obsługiwane linki internetowe</string>
     <string name="app_links_description">W systemie Android 12+ linki do obsługiwanych domen otwierają się domyślnie w przeglądarce, chyba że zostaną zatwierdzone</string>
     <string name="app_links_unverified_banner_title">Niezweryfikowane linki internetowe</string>

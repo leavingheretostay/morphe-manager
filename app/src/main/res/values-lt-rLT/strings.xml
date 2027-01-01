@@ -410,7 +410,7 @@ Pasirinkite, iš kur paimti jos APK"</string>
     <string name="home_invalid_signature_title">Nepatvirtintas APK</string>
     <string name="home_invalid_signature_message">Pasirinktas &lt;b&gt;%s&lt;/b&gt; APK nesutampa su numatytu pasirašymo sertifikatu. Jis gali būti modifikuotas arba gautas iš nepatikimo šaltinio</string>
     <string name="home_invalid_signature_badge">Šis APK galimai neoriginalus</string>
-    <string name="home_invalid_signature_broken_message">&lt;b&gt;%s&lt;/b&gt; pasirinktas APK nepraėjo parašo patikros. Tikima, kad jis yra sugadintas arba dar nebuvo visiškai atsisiųstas, todėl atsisiųskite jį dar kartą arba pasirinkite kitą failą</string>
+    <string name="home_invalid_signature_broken_message">&lt;b&gt;%s&lt;/b&gt; pasirinktas APK nepraėjo parašo patikros. Manoma, kad jis yra sugadintas arba dar nebuvo visiškai atsisiųstas, todėl atsisiųskite jį dar kartą arba pasirinkite kitą failą</string>
     <string name="home_invalid_signature_broken_badge">Šis APK gali būti sugadintas arba nepilnas</string>
     <string name="home_invalid_signature_expected">Tikimas sertifikatas</string>
     <string name="home_invalid_signature_actual">APK sertifikatas</string>
@@ -543,10 +543,10 @@ Pataisyta programėlė čia nebus įdiegta. Vietoje to pasirinkite šiam įrengi
     <string name="batch_patch_auto_download_stopped">Automatinis APK atsisiuntimas sustabdytas</string>
     <string name="batch_patch_auto_download_stop">Sustabdyti atsisiuntimus</string>
     <string name="batch_patch_auto_download_kept">„%s“ atsisiuntimo APK failo nepavyko naudoti, todėl išsaugotas ankstesnis</string>
-    <string name="batch_patch_auto_skip_unverifiable">Neatsisiųsta automatiškai, nes atsisiųsti APK failo neįmanoma patikrinti lyginant su programėlės parašu</string>
+    <string name="batch_patch_auto_skip_unverifiable">Neatsisiųsta automatiškai, nes atsisiųsto APK failo neįmanoma patikrinti lyginant su programėlės parašu</string>
     <string name="batch_patch_auto_skip_ignored">Neatsisiųsta automatiškai, nes ši versija yra ignoruojama</string>
-    <string name="batch_patch_auto_skip_stock_newer">Neatsisiųsta automatiškai, nes montavimui reikalinga originali programėlė palaikoma versija, o įdengta versija yra naujesnė</string>
-    <string name="batch_patch_auto_skip_install_newer">Neatsisiųsta automatiškai, nes šio įrenginio modifikuota programėlė yra naujesnė ir „Android“ negali įdengti senesnės versijos virš jos</string>
+    <string name="batch_patch_auto_skip_stock_newer">Neatsisiųsta automatiškai, nes montavimui reikalinga palaikoma originalios programėlės versija, o įdiegta versija yra naujesnė</string>
+    <string name="batch_patch_auto_skip_install_newer">Neatsisiųsta automatiškai, nes šio įrenginio pataisyta programėlė yra naujesnė ir „Android“ negali įdiegti senesnės versijos virš jos</string>
     <string name="batch_patch_edit_patches">Pasirinkti pataisas</string>
     <string name="batch_patch_state_no_apk">Nėra APK</string>
     <string name="batch_patch_state_no_patches">Nėra pataisų</string>
@@ -608,12 +608,12 @@ Pataisyta programėlė čia nebus įdiegta. Vietoje to pasirinkite šiam įrengi
     <string name="home_app_info_patch_update_available">Pataisos atnaujinimas prieinamas</string>
     <string name="home_app_info_patch_update_available_description">Šiai versijai pasirodė naujesni pataisai. Modifikuokite ją dar kartą, kad gautumėte naujausius ištaisymus</string>
     <string name="home_app_info_app_update_available">Yra programos naujinimas</string>
-    <string name="home_app_info_app_update_available_description">Pataisų šaltiniai palaiko naujesnį šios programėlės versiją. Modifikuokite ją dar kartą, kad pereitumėte prie jos</string>
+    <string name="home_app_info_app_update_available_description">Pataisų šaltiniai palaiko naujesnę šios programėlės versiją. Pataisykite ją dar kartą, kad pereitumėte prie jos</string>
     <string name="home_app_info_newest_supported_version">Naujausia palaikoma</string>
     <string name="home_app_info_version_move">Įdiegta %1$s, naujausia palaikoma %2$s</string>
     <string name="home_app_info_version_restore">Įdiegta %1$s, pataisyta %2$s</string>
     <string name="home_app_info_app_deleted_warning">Programėlė buvo pašalinta</string>
-    <string name="home_app_info_app_deleted_description">Programėlės nebėra šiame įrenginyje. Modifikuokite ją dar kartą, kad grąžintumėte ją</string>
+    <string name="home_app_info_app_deleted_description">Programėlės nebėra šiame įrenginyje. Pataisykite ją dar kartą, kad grąžintumėte ją</string>
     <string name="home_app_info_not_patched_description">Versija be pataisų pakeitė versiją, kurią modifikavo Morphe. Modifikuokite ją dar kartą, kad grąžintumėte juos</string>
     <string name="home_app_info_mount_replaced_description">Kita versija pakeitė prijungtą programėlę, todėl pataisa nebepritaikoma. Atkūrimas grąžina pataisytą versiją</string>
     <string name="home_app_info_mount_replaced_by_play_store_description">„Google Play“ atnaujino prijungtą programą, todėl pataisa nebepritaikoma. Atkūrimas grąžina pataisytą versiją. Kad ji išliktų pataisyta, „Google Play“ programoje išjunkite automatinį atnaujinimą.</string>
@@ -915,18 +915,18 @@ Pašalinus bus visam laikui ištrinti visi programos duomenys."</string>
     <string name="settings_appearance_pure_black">Gili juoda</string>
     <string name="settings_appearance_pure_black_description">Naudoja grynus juodus fonus</string>
     <string name="settings_appearance_color_accents">Programų ir šaltinių spalvos</string>
-    <string name="settings_appearance_color_accents_description">Naudojama kiekvienos programėlės ir šaltinio spalva, o ne akcentinė</string>
+    <string name="settings_appearance_color_accents_description">Naudojama kiekvienos programėlės ir šaltinio spalva, o ne akcento spalva</string>
     <string name="settings_appearance_outlines">Kontūrai</string>
     <string name="settings_appearance_outlines_description">Nubrėžia ploną kraštą aplink korteles, skydelius ir mygtukus</string>
     <string name="settings_appearance_glass">Stiklo stilius</string>
     <string name="settings_appearance_blur">Blukinimas</string>
     <string name="settings_appearance_glass_solid">Vienlydis</string>
-    <string name="settings_appearance_glass_solid_description">Paslepia tai, kas slenka po antraščių, juostų ir panelių</string>
+    <string name="settings_appearance_glass_solid_description">Paslepia tai, kas slenka po antraštėmis, juostomis ir paneliais</string>
     <!-- Glass that blurs what is behind it -->
     <string name="settings_appearance_glass_frosted">Matinis</string>
     <!-- Clear glass that bends what is behind it at its edges, like a drop of water -->
     <string name="settings_appearance_glass_liquid">Skystas</string>
-    <string name="settings_appearance_glass_liquid_description">Lygiai per lęšį išlenkia tai, kas slenka po antraščių, juostų ir panelių</string>
+    <string name="settings_appearance_glass_liquid_description">Išlenkia tai, kas slenka po antraštėmis, juostomis ir paneliais, lyg per lęšį</string>
     <string name="settings_appearance_blur_description">Neryškiuoja tai, kas slenka po antraštėmis, juostomis ir skyriais</string>
     <!-- Settings - Appearance Tab - Language Selector -->
     <string name="settings_appearance_app_language">Programėlės kalba</string>
@@ -1085,7 +1085,7 @@ Pataisoms tai įtakos neturi: įjunkite išankstines pataisas kiekvienam šaltin
     <!-- "%1$s" is the name of the code host, "%2$s" is the account name -->
     <string name="settings_advanced_access_token_account">Prisijungta prie %1$s kaip %2$s</string>
     <!-- "%s" is the name of the code host, GitHub or GitLab -->
-    <string name="settings_advanced_access_token_rejected">%s šį raktą atmetė. Galbūt jis pasenęs arba buvo panaikintas</string>
+    <string name="settings_advanced_access_token_rejected">%s šį raktą atmetė. Galbūt jis pasibaigė arba buvo panaikintas</string>
     <!-- "%s" is the name of the code host, GitHub or GitLab -->
     <string name="settings_advanced_access_token_unreachable">Nepavyko susisiekti su %s, kad būtų patikrintas šis raktas</string>
     <string name="settings_advanced_github_pat_export_include_label">Įtraukti į nustatymų eksportą</string>
@@ -1194,9 +1194,9 @@ Vaizdų matmenys turi būti tokie:
     <string name="installer_status_shizuku_unsupported">Įdiegta „Shizuku“ versija nepalaikoma</string>
     <string name="installer_action_open_shizuku">Atidaryti „Shizuku“</string>
     <string name="installer_hint_generic">Diegimas nepavyko. Bandykite dar kartą arba pasirinkite kitą diegimo įrankį</string>
-    <string name="installer_hint_conflict_system">Įdengta sisteminė programėlė su šiuo paketo pavadimu, o sisteminių programėlių pašalinti negalima. Pataisykite ją naudojant unikalią paketo pavadinimą arba įmontuokite ją naudojant root teisėmis</string>
+    <string name="installer_hint_conflict_system">Įdiegta sisteminė programėlė su šiuo paketo pavadinimu, o sisteminių programėlių pašalinti negalima. Pataisykite ją naudojant unikalų paketo pavadinimą arba įmontuokite ją naudojant root teisėmis</string>
     <string name="installer_hint_conflict_elsewhere">Kito pasirašymo kopija šios programėlės yra įdiegta kitam šio įrenginio vartotojui arba kitame profilyje, pavyzdžiui, darbo profilyje ar privačioje erdvėje. Tai taip pat gali būti programėlė, kuri buvo ištrinta, bet jos duomenys buvo išsaugoti. Norėdami tęsti, pašalinkite tą kopiją</string>
-    <string name="installer_hint_conflict_permissions">Šios programėlės dalijasi leidimais su šia programėle ir turi skirtingus parašus: %s. Pašalinkite jas arba pataisykite šią programėlę naudojant unikalią paketo pavadinimą</string>
+    <string name="installer_hint_conflict_permissions">Šios programėlės dalijasi leidimais su šia programėle ir turi skirtingus parašus: %s. Pašalinkite jas arba pataisykite šią programėlę naudojant unikalų paketo pavadinimą</string>
     <string name="installer_hint_conflict_permissions_unremovable">Šios programėlės dalijasi leidimais su šia programėle ir yra pasirašytos kitaip: %s. Kai kurių čia pašalinti neįmanoma, todėl modifikuokite šią programėlę naudodami jai skirtą paketo pavadinimą</string>
     <string name="installer_confirm_notification_title">Patvirtinkite diegimą</string>
     <string name="installer_confirm_notification_text">Palieskite, kad užbaigtumėte pataisytos programos diegimą</string>
@@ -1479,7 +1479,7 @@ Išsami informacija: %2$s"</string>
     <string name="about_link_donate">Aukoti</string>
     <string name="about_link_website">Svetainė</string>
     <string name="about_link_translations">Vertimai</string>
-    <string name="contributors">Prisidėjėliai</string>
+    <string name="contributors">Prisidėjusieji</string>
     <!-- Periods the contributors are listed for, picked from a menu in the header -->
     <string name="contributors_all_time">Visą laiką</string>
     <string name="contributors_6_months">6 mėnesiai</string>

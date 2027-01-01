@@ -1106,7 +1106,7 @@
     <string name="settings_advanced_patch_options_custom_branding_app_name_hint">输入自定义名称</string>
     <string name="settings_advanced_patch_options_path_gone">无法再读取此文件夹。请重新选择或清除，否则修补将停止并询问此事</string>
     <string name="settings_advanced_patch_options_custom_branding_app_icon">应用图标</string>
-    <string name="settings_advanced_patch_options_custom_branding_app_icon_description">应用程序补丁所使用的图标，也用于以后无法更改的地方，例如 Android Auto</string>
+    <string name="settings_advanced_patch_options_custom_branding_app_icon_description">修补后应用所使用的图标，也用于以后无法更改的地方，例如 Android Auto</string>
     <string name="settings_advanced_patch_options_custom_branding_app_icon_needs_folder">自定义应用图标需要包含图标图片的文件夹</string>
     <string name="settings_advanced_patch_options_custom_branding_custom_icon">自定义图标</string>
     <string name="settings_advanced_patch_options_custom_branding_custom_icon_instruction">"用于作为自定义图标的图像文件夹。
@@ -1400,7 +1400,7 @@ morphe_header_custom_dark.png
     <string name="settings_system_patch_selection_reset_all_confirm_title">重置补丁选择?</string>
     <string name="settings_system_patch_selection_reset_selected_confirm_title">重置选定的软件包？</string>
     <string name="settings_system_patch_selection_reset_source_confirm_title">重置补丁选择?</string>
-    <string name="settings_system_patch_selection_total_summary_format">%1$s 跨 %2$s</string>
+    <string name="settings_system_patch_selection_total_summary_format">%1$s，涉及 %2$s</string>
     <string name="settings_system_patch_selection_source_format">源 #%s</string>
     <string name="settings_system_patch_selection_reset_all_warning">这将永久删除所有保存的补丁选择，适用于所有包和源</string>
     <string name="settings_system_patch_selection_reset_source_warning">这将永久删除在&lt;b&gt;%2$s&lt;/b&gt;中，为&lt;b&gt;%1$s&lt;/b&gt;保存的补丁选择。</string>

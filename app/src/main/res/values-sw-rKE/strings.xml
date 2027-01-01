@@ -312,7 +312,7 @@
     <string name="home_apk_helper_installed_incompatible">Toleo lililosakinishwa haliwezi kufanyiwa marekebisho</string>
     <string name="home_apk_use_saved_copy">Tumia nakala iliyohifadhiwa</string>
     <string name="home_apk_use_installed_app">Tumia programu iliyosakinishwa</string>
-    <string name="home_apk_use_saved_unsupported">Patch hizi hazisaidii nakala hii iliyohifadhiwa. Kuzipatch kutakuomba uthibitishe, au uchague APK nyingine</string>
+    <string name="home_apk_use_saved_unsupported">Viraka hivi haviungi mkono nakala hii iliyohifadhiwa. Kuipatch kutakuomba uthibitishe, au uchague APK nyingine</string>
     <string name="home_apk_use_installed_unverified">Hakuwezi kuthibitishwa saini ya programu iliyosakinishwa, kwa hivyo inaweza kuwa tayari imerekebishwa</string>
     <string name="home_unverified">Hajathibitishwa</string>
     <string name="home_install_verification_pending">Inakagua usakinishaji…</string>
@@ -342,8 +342,8 @@
     <string name="home_download_instructions_download_button_toast_4">Bado haijafika… bado haijafika… 🙈</string>
     <string name="home_download_instructions_download_button_toast_5">Sawa, naheshimu juhudi zako 🫡</string>
     <string name="home_download_instructions_download_button_toast_6">Sasa wewe ni mkaguzi rasmi wa kitufe cha Morphe 🏅</string>
-    <string name="home_download_instructions_step3">Subiri pakua ikamilike, na &lt;b&gt;usisakinishe&lt;/b&gt; APK</string>
-    <string name="home_download_instructions_step3_mount">Subiri pakua ikamilike, kisha &lt;b&gt;sakinisha APK&lt;/b&gt;</string>
+    <string name="home_download_instructions_step3">Subiri upakuaji ukamilike, na &lt;b&gt;usisakinishe&lt;/b&gt; APK</string>
+    <string name="home_download_instructions_step3_mount">Subiri upakuaji ukamilike, kisha &lt;b&gt;sakinisha APK&lt;/b&gt;</string>
     <string name="home_download_instructions_step4">Baada ya kupakua kukamilika, rudi kwenye Morphe</string>
     <string name="home_download_instructions_step4_mount">Baada ya kusakinisha APK ya asili, rudi kwenye Morphe</string>
     <string name="home_download_instructions_continue_to">Endelea kwenda %s</string>
@@ -743,7 +743,7 @@ Kuondoa programu kutaondoa data zote za programu kabisa"</string>
     <string name="patcher_storage_badge_rejected">Haitumiki</string>
     <string name="batch_patch_option_paths_skipped">Faili za chaguo la patch hazipo na zirukwa: %1$s</string>
     <string name="patcher_missing_patches_title">Baadhi ya patch zimepotea</string>
-    <string name="patcher_missing_patches_description">Uteuzi ulihifadhiwa kwa programu hii unataja viraka ambavyo chanzo kilichowezeshwa hakivitoi tena. Kuendelea kutapakia programu bila viraka hivyo</string>
+    <string name="patcher_missing_patches_description">Uteuzi ulihifadhiwa kwa programu hii unataja viraka ambavyo chanzo kilichowezeshwa hakivitoi tena. Kuendelea kutaipatch programu bila viraka hivyo</string>
     <string name="patcher_missing_patches_label">Hazitolewi tena</string>
     <string name="patcher_option_paths_gone_title">Faili za chaguo la patch hazipo</string>
     <string name="patcher_option_paths_gone_description">Chaguo moja au zaidi la patch linaelekeza kwenye faili ambazo hazipo tena. Ondoa njia za patch bila hizo, au rudisha faili na ujaribu tena</string>
@@ -944,7 +944,7 @@ Kuondoa programu kutaondoa data zote za programu kabisa"</string>
     <string name="settings_appearance_repatch_notice">Taarifa ya kupatch upya</string>
     <string name="settings_appearance_repatch_notice_description">Inaonyesha bango wakati programu zilizorekebishwa zinapoweza kusasishwa</string>
     <string name="settings_appearance_swipes">Kupapasa kadi</string>
-    <string name="settings_appearance_swipes_description">Chagua kile ambacho kupapasa kadi ya programu hufanya kila upande, kisha ijaribu kwenye kadi hii</string>
+    <string name="settings_appearance_swipes_description">Chagua kitendo cha kutelezesha kadi ya programu kila upande, kisha ujaribu kwenye kadi hii</string>
     <string name="settings_appearance_swipes_left">Swipe kushoto</string>
     <string name="settings_appearance_swipes_right">Swipe kulia</string>
     <string name="home_swipe_none">Hakuna</string>
@@ -1191,7 +1191,7 @@ Vipimo vya picha lazima viwe kama ifuatavyo:
     <string name="mount_downgrade_title">Sakinisha toleo la zamani?</string>
     <string name="mount_downgrade_message">%1$s %2$s imesakinishwa. Kusakinisha patch hii kutasakinisha toleo la zamani %3$s juu yake na kuhifadhi data ya programu</string>
     <string name="mount_downgrade_notice">Data iliyohifadhiwa na toleo jipya inaweza isiweze kufunguka katika toleo la zamani, na programu inaweza kufungwa ghafla wakati wa kuanza hadi data yake ifutwe</string>
-    <string name="installer_status_shizuku_unsupported">Toleo la Shizuku lililosakinishwa haliungwi</string>
+    <string name="installer_status_shizuku_unsupported">Toleo la Shizuku lililosakinishwa haliungwi mkono</string>
     <string name="installer_action_open_shizuku">Fungua Shizuku</string>
     <string name="installer_hint_generic">Usakinishaji umefeli. Jaribu tena au badilisha kwenda kwa kisakinishi kingine</string>
     <string name="installer_hint_conflict_system">Programu ya mfumo yenye jina hili la kifurushi imesakinishwa, na programu za mfumo haziwezi kufutwa. Ipatche chini ya jina lake binafsi la kifurushi, au iunganishe kwa root</string>
@@ -1316,7 +1316,7 @@ Maelezo: %2$s"</string>
     <string name="settings_system_auto_backup_last">Nakala ya mwisho: %s</string>
     <string name="settings_system_auto_backup_folder">Folda</string>
     <string name="settings_system_auto_backup_folder_name">Nakala za Morphe</string>
-    <string name="settings_system_auto_backup_folder_failed">Haiwezi kutumika folda hii: %s</string>
+    <string name="settings_system_auto_backup_folder_failed">Folda hii haikuweza kutumika: %s</string>
     <string name="settings_system_auto_backup_interval">Mzunguko wa nakala</string>
     <string name="settings_system_auto_backup_signing_key">Jumuisha ufunguo wa saini</string>
     <string name="settings_system_auto_backup_signing_key_description">Huhifadhi ufunguo unaotia saini programu zilizorekebishwa kando ya mipangilio</string>
@@ -1370,7 +1370,7 @@ Maelezo: %2$s"</string>
     <string name="settings_system_storage_temporary_description">Faili za kazi zilizoundwa wakati wa kupatch</string>
     <string name="settings_system_storage_clear_all">Futa kache zote</string>
     <string name="settings_system_storage_clear_all_description">Kila kache iliyoorodheshwa hapo juu</string>
-    <string name="settings_system_storage_clear_all_confirm">Kila kache hapo juu itafutwa. APKs asilia na zilizorekebishwa zitabaki</string>
+    <string name="settings_system_storage_clear_all_confirm">Kila kache hapo juu itafutwa. APKs asilia na zilizopatchwa zitabaki</string>
     <string name="settings_system_storage_cleared">Imewekwa huru %s</string>
     <string name="settings_system_storage_patch_running_warning">Patch inafanya kazi na inatumia faili hizi. Kuzifuta sasa kutasababisha kushindwa</string>
     <string name="settings_system_storage_clear_anyway">Futa hata hivyo</string>

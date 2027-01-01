@@ -72,6 +72,7 @@
     <string name="home_update_success">উৎসসমূহ আপডেট সম্পূৰ্ণ হৈছে</string>
     <string name="home_update_success_subtitle">আপোনাৰ উৎসসমূহ আপ-টু-ডেট আছে</string>
     <string name="home_sources_are_loading">উৎসসমূহ লোড হৈ আছে, অনুগ্ৰহ কৰি অপেক্ষা কৰক…</string>
+    <string name="home_sources_no_patches">সক্ৰিয় কৰা উৎসসমূহৰ কোনোটোতে প্যাচ নাই</string>
     <string name="home_search_apps">এপসমূহ সন্ধান কৰক</string>
     <string name="list_options_title">ছৰ্ট আৰু ফিল্টাৰ</string>
     <string name="list_options_state_description">%1$s ৰ দ্বাৰা ছৰ্ট কৰা হৈছে, %2$s ৰ দ্বাৰা ফিল্টাৰ কৰা হৈছে</string>
@@ -180,7 +181,10 @@
     <string name="sources_sort_manual_hint">পুনৰ সজাবলৈ এটা উৎসত লং-প্ৰেছ কৰক</string>
     <string name="sources_sort_last_updated">শেষবাৰ আপডেট কৰা হৈছে</string>
     <string name="sources_sort_enabled_first">সক্ৰিয়বোৰ আগতে</string>
+    <string name="sources_group_categories_hint">কোনো উৎসক দীৰ্ঘ সময় টিপিলে ইয়াক এটা শ্ৰেণীলৈ স্থানান্তৰ কৰিব পাৰি</string>
+    <string name="sources_category_name_description">উৎস পৃষ্ঠাখনে ইয়াৰ উৎসসমূহ এই নামৰ অধীনত শ্ৰেণীবদ্ধ কৰে</string>
     <!-- %s is the name of the category the sources fall back to -->
+    <string name="sources_category_delete_moves_sources">ইয়াৰ উৎসসমূহ &lt;b&gt;%s&lt;/b&gt;-লৈ ঘূৰি যাব</string>
     <string name="sources_patches_source_disabled_hint">এই উৎসটো নিষ্ক্ৰিয় কৰা হৈছে। ইয়াৰ পেচবোৰ কেৱল সহায়ৰ বাবে তালিকাভুক্ত কৰা হৈছে আৰু প্ৰয়োগ কৰা হোৱা নাই</string>
     <string name="sources_management_open_in_browser">ব্ৰাউজাৰত খোলক</string>
     <string name="sources_management_report_issue">এটা সমস্যাৰ ৰিপৰ্ট কৰক</string>
@@ -220,13 +224,14 @@
     <string name="sources_management_metadata_unavailable_hint">শেহতীয়া ৰিলিজটো পৰীক্ষা কৰিব পৰা নগ\'ল। সংস্থাপন কৰা বান্ডেলৰ সৈতে পেচিং কৰিও কাম চলিব, আৰু পৰৱৰ্তী আপডেট পৰীক্ষাত পুনৰ চেষ্টা কৰা হ\'ব</string>
     <string name="sources_management_metadata_unavailable_hint_missing">পেচ বান্ডেলটো ডাউনলোড কৰিব পৰা নগ\'ল। উৎস URL টো ভুল হ\'ব পাৰে বা ফাইলটো বিদ্যমান নাই</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">পাচ বান্ডিলটো ডাউনলোড কৰিব পৰা নগ’ল। উৎস URL টো ভুল হ’ব পাৰে বা ফাইলটো বিদ্যমান নাই। ইয়াৰ পৰিবৰ্তন কৰিবলৈ টেপ কৰক</string>
+    <string name="sources_management_awaits_download_hint">প্যাচ বাণ্ডিলটো এতিয়াও ডাউনলোড কৰা হোৱা নাই। ডাউনলোড কৰিবলৈ টিপক</string>
     <string name="sources_management_outdated_manager_badge">Morphe আপডেট কৰক</string>
     <string name="sources_management_outdated_manager_hint">এই উৎসটো পেচৰ %1$s ৰ বাবে নিৰ্মিত, কিন্তু Morphe %2$s ত পেচৰ %3$s অন্তৰ্ভুক্ত আছে। ইয়াক ব্যৱহাৰ কৰিবলৈ Morphe আপডেট কৰক</string>
     <string name="sources_management_held_back_badge">ক্ৰাশ কৰিছে</string>
     <string name="sources_management_held_back_hint">এই উৎসটো লোড কৰাৰ সময়ত Morphe ক্ৰাশ কৰিছে, সেয়েহে ইয়াক বাদ দিয়া হৈছে। পুনৰ চেষ্টা কৰিবলৈ ইয়াক আপডেট বা ৰি-ইমপৰ্ট কৰক</string>
     <string name="sources_management_signed_by">স্বাক্ষৰ কৰা</string>
     <string name="sources_management_signing_key_changed_badge">কী সলনি কৰা হৈছে</string>
-    <string name="sources_management_signing_key_changed_hint">শেহতীয়া ৰিলিজটো এই উৎসই আগতে ব্যৱহাৰ কৰা কী ৰ দ্বাৰা স্বাক্ষৰ কৰা হোৱা নাই, সেয়েহে ইয়াক সংস্থাপন কৰা হোৱা নাই। পৰীক্ষা কৰিবলৈ টিপ কৰক</string>
+    <string name="sources_management_signing_key_changed_hint">শেহতীয়া ৰিলিজটো এই উৎসই আগতে ব্যৱহাৰ কৰা কীৰ দ্বাৰা স্বাক্ষৰ কৰা হোৱা নাই, সেয়েহে ইয়াক সংস্থাপন কৰা হোৱা নাই। পৰীক্ষা কৰিবলৈ টিপ কৰক</string>
     <string name="sources_management_release_incomplete_badge">ভংগ হোৱা ৰিলিজ</string>
     <string name="sources_management_release_incomplete_hint">শেহতীয়া ৰিলিজটোত Morphe-এ লোড কৰিব পৰা কোনো পেচ নাই, সেয়েহে ইয়াক সংস্থাপন কৰা হোৱা নাই। ইয়াৰ লেখকজনে এটা সংশোধন কৰা ৰিলিজ প্ৰকাশ কৰিব লাগিব</string>
     <string name="sources_management_source_enabled">উৎস সক্ৰিয় কৰা হৈছে</string>
@@ -272,7 +277,7 @@
     <string name="sources_release_incomplete_local">ফাইলটোত Morphe-এ লোড কৰিব পৰা কোনো পেচ নেই। সম্ভৱতঃ ই Android সমৰ্থন অবিহনে নিৰ্মিত হৈছে</string>
     <string name="sources_signing_key_changed">চাইনিং কী সলনি হৈছে</string>
     <string name="sources_signing_key_missing">ৰিলিজটো চাইন কৰা হোৱা নাই</string>
-    <string name="sources_signing_key_trust_message">সৰ্বশেষ ৰিলিজটো এটা বেলেগ কীৰ দ্বাৰা ছাইন কৰা হৈছে। হয়তো ডেভেলপাৰৰ তেওঁলোকৰ কীটো সলাইছে, অথবা অন্য কোনোবাই এই ৰিলিজটো প্ৰকাশ কৰিছে। যদি ডেভেলপাৰৰ দ্বাৰা নতুন কীৰ ঘোষণা কৰা হয় তেন্তেহে ইয়াক বিশ্বাস কৰক</string>
+    <string name="sources_signing_key_trust_message">সৰ্বশেষ ৰিলিজটো এটা বেলেগ কীৰ দ্বাৰা চাইন কৰা হৈছে। হয়তো ডেভেলপাৰৰ তেওঁলোকৰ কীটো সলাইছে, অথবা অন্য কোনোবাই এই ৰিলিজটো প্ৰকাশ কৰিছে। যদি ডেভেলপাৰৰ দ্বাৰা নতুন কীৰ ঘোষণা কৰা হয় তেন্তেহে ইয়াক বিশ্বাস কৰক</string>
     <string name="sources_signing_key_trust_message_unsigned">সৰ্বশেষ ৰিলিজটো ছাইন কৰা হোৱা নাই। হয়তো ডেভেলপাৰৰ এই ৰিলিজবোৰ ছাইন কৰা বন্ধ কৰিছে, অথবা অন্য কোনোবাই এই ৰিলিজটো প্ৰকাশ কৰিছে। যদি ডেভেলপাৰৰ দ্বাৰা ইয়াৰ ঘোষণা কৰা হয় তেন্তেহে ইয়াক বিশ্বাস কৰক</string>
     <string name="sources_signing_key_trusted">বিশ্বাসযোগ্য কী</string>
     <string name="sources_signing_key_new">নতুন কী</string>
@@ -389,14 +394,16 @@
     <string name="expert_mode_selected_only_off">সকলো পেচ দেখুওৱা হৈছে</string>
     <string name="expert_mode_universal_patches">ইউনিভাৰ্চেল পেচ</string>
     <!-- Heads the app versions that the patches listed under it are made for -->
+    <string name="app_patches_compatible_versions">সমৰ্থিত সংস্কৰণসমূহ</string>
     <!-- Button under the warning about selected patches made for other app versions -->
-    <string name="expert_mode_other_versions_deselect">তেওঁলোকক নিৰ্বাচন নকৰক</string>
+    <string name="expert_mode_other_versions_deselect">তেওঁলোকৰ নিৰ্বাচন বাদ দিয়ক</string>
     <string name="expert_mode_new_patches">নতুন</string>
     <string name="expert_mode_options_customized">কাষ্টমাইজ কৰা</string>
     <string name="expert_mode_patch_required_by_installer">নিৰ্বাচিত ইনষ্টল টার্গেটৰ বাবে প্ৰয়োজনীয়</string>
     <!-- %s is one or more patch names. Shown on a patch that is not selected -->
+    <string name="expert_mode_patch_required_by_patches">%s-ৰ বাবে প্ৰয়োজনীয়, তথাপি প্ৰয়োগ কৰা হৈছে</string>
     <string name="expert_mode_patch_unavailable_for_installer">নিৰ্বাচিত ইনষ্টল টার্গেটৰ বাবে উপলব্ধ নহয়</string>
-    <string name="expert_mode_patch_unavailable_for_architecture">%s এর বাবে এটা APK বিল্ড কৰাৰ প্ৰয়োজন</string>
+    <string name="expert_mode_patch_unavailable_for_architecture">%s ৰ বাবে এটা APK বিল্ড কৰাৰ প্ৰয়োজন</string>
     <string name="expert_mode_multiple_sources_warning_title">একাধিক পেচ উৎস নিৰ্বাচিত কৰা হৈছে</string>
     <string name="expert_mode_multiple_sources_warning_conflict">বেলেগ বেলেগ উৎসৰ পৰা অহা পেচসমূহ একেলগে কাম কৰিবলৈ নিৰ্মিত হোৱা নাই আৰু ইয়াৰ ফলত সংঘাত হ\'ব পাৰে বা এপটো বিকল হ\'ব পাৰে</string>
     <!-- Home Screen - Home Sub-Dialogs -->
@@ -519,8 +526,8 @@
     <string name="batch_patch_preparing_next">পৰৱৰ্তী এপটো প্ৰস্তুত কৰা হৈছে…</string>
     <string name="batch_patch_progress_counter">%2$s ৰ ভিতৰত %1$s পেচিং হৈছে</string>
     <string name="batch_patch_summary">%1$s প্যাচ কৰা হৈছে, %2$s বিফল হৈছে, %3$s বাদ দিয়া হৈছে</string>
-    <string name="batch_patch_saved_hint">প্যাচ কৰা APK সমূহ সংৰক্ষিত হৈছে। সেইবোৰ এতিয়াই বা পিছত হোম স্ক্ৰীনৰ পৰা ইনষ্টল কৰক</string>
-    <string name="batch_patch_not_kept_hint">প্যাচ কৰা APK সমূহ সংৰক্ষিত নহয়। এই স্ক্ৰীনটো বন্ধ কৰাৰ আগতে সেইবোৰ ইনষ্টল বা এক্সপৰ্ট কৰক</string>
+    <string name="batch_patch_saved_hint">পেচ কৰা APK সমূহ সংৰক্ষিত হৈছে। সেইবোৰ এতিয়াই বা পিছত হোম স্ক্ৰীনৰ পৰা ইনষ্টল কৰক</string>
+    <string name="batch_patch_not_kept_hint">পেচ কৰা APK সমূহ সংৰক্ষিত নহয়। এই স্ক্ৰীনটো বন্ধ কৰাৰ আগতে সেইবোৰ ইনষ্টল বা এক্সপোর্ট কৰক</string>
     <string name="batch_patch_multiple_sources">কিছুমান এপে একাধিক উৎসৰ পৰা প্যাচ সংগ্ৰহ কৰে, যাৰ ফলত সংঘাত সৃষ্টি হ’ব পাৰে</string>
     <string name="batch_patch_needs_apk">কোনো APK উপলব্ধ নহয়, এটা ফাইল সংলগ্ন কৰক</string>
     <string name="batch_patch_wrong_package">সংলগ্ন কৰা ফাইলটো %s ৰ অন্তৰ্গত</string>
@@ -815,6 +822,7 @@
     <string name="patcher_out_of_memory_message">প্যাচৰটো %1$s MB হীপেৰে মেমৰীৰ অভাৱত পৰিছে। এই এপটো নিৰ্বাচিত প্যাচবোৰৰ বাবে খুব ডাঙৰ। কম সংখ্যক প্যাচ উৎসৰ সৈতে প্যাচ কৰিবলৈ চেষ্টা কৰক, অথবা কম সংখ্যক প্যাচ নিৰ্বাচন কৰক</string>
     <string name="install_app_success">সফলভাৱে ইনষ্টল কৰা হৈছে</string>
     <!-- Shown when the install itself went well, but Morphe failed to save its own record of the app. -->
+    <string name="install_app_not_recorded">এপটো ইনষ্টল হৈছে, কিন্তু Morphe-এ ইয়াক প্যাচ কৰা এপসমূহত যোগ কৰিব পৰা নাই</string>
     <string name="install_app_fail">এপ ইনষ্টল কৰাত ব্যৰ্থ হৈছে: %s</string>
     <string name="install_ignore_signature">যিকোনো ধৰণেই ইনষ্টল কৰক</string>
     <string name="install_ignore_signature_description">এপ ডেটা সংৰক্ষিত থাকে, কিন্তু ই কেৱল তেতিয়াহে কাম কৰে যদি এটা ৰুট মডিউলে Android ৰ স্বাক্ষৰ ভেৰিফিকেচন বন্ধ কৰে</string>
@@ -1270,7 +1278,7 @@ morphe_header_custom_dark.png
     <string name="settings_system_notifications_ringtone_picker_title">এটা টোন বাছনি কৰক</string>
     <!-- Settings - System Tab - Import and Export Section -->
     <string name="settings_system_signing_key">ছাইনিং কী</string>
-    <string name="settings_system_signing_key_description">পেচ কৰা এপ্সসমূহক চাইন কৰা কীটো বেকআপ লয় বা ৰিস্টোৰ কৰে</string>
+    <string name="settings_system_signing_key_description">পেচ কৰা এপসমূহক চাইন কৰা কীটো বেকআপ লয় বা ৰিস্টোৰ কৰে</string>
     <string name="settings_system_signing_key_dialog_description">Morphe-ৰ দ্বাৰা পেচ কৰা প্ৰতিটো এপ এই কী-টোৰে ছাইন কৰা হয়। ইয়াৰ এটা কপি সংৰক্ষণ কৰি ৰাখক: ইয়াৰ অবিহনে, পেচ কৰা এপবোৰ আন-ইনষ্টল কৰাৰ পিছতহে আপডেট কৰিব পৰা যাব</string>
     <string name="settings_system_signing_key_missing">আপুনি প্ৰথমবাৰ পেচ কৰাৰ সময়ত Morphe-এ এটা কী সৃষ্টি কৰিব</string>
     <string name="settings_system_signing_key_created">সৃষ্টি কৰা হৈছে %s</string>
@@ -1357,7 +1365,7 @@ morphe_header_custom_dark.png
     <string name="settings_system_storage_installer_cache_title">বাহ্যিক ইনষ্টলাৰ কেচ</string>
     <string name="settings_system_storage_installer_cache_description">তৃতীয় পক্ষৰ ইনষ্টলাৰলৈ পঠিওৱা APKৰ নকলসমূহ</string>
     <string name="settings_system_storage_patcher_workspace_title">পেচাৰ ৱৰ্কস্পেচ</string>
-    <string name="settings_system_storage_patcher_workspace_description">প্যাচাৰ ৰাণটাইম ফাইল আৰু অনাথ স্ক্ৰেচ ডাটা</string>
+    <string name="settings_system_storage_patcher_workspace_description">পেচাৰ ৰাণটাইম ফাইল আৰু অনাথ স্ক্ৰেচ ডাটা</string>
     <string name="settings_system_storage_temporary_title">সাময়িক ফাইলসমূহ</string>
     <string name="settings_system_storage_temporary_description">প্যাচিং কৰাৰ সময়ত সৃষ্টি হোৱা কৰ্মৰত ফাইলবোৰ</string>
     <string name="settings_system_storage_clear_all">সকলো কেচ পৰিষ্কাৰ কৰক</string>

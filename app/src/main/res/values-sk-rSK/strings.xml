@@ -635,7 +635,7 @@ Upravená aplikácia sa sem nenainštaluje. Vyberte namiesto toho APK vytvorený
     <string name="app_links_all_verified">Všetky podporované odkazy sú nakonfigurované tak, aby sa otvárali v tejto aplikácii</string>
     <string name="app_links_fix">Opraviť odkazy</string>
     <string name="app_links_allow_shizuku">Povoliť prístup pre Shizuku</string>
-    <string name="app_links_shizuku_permission_hint">Povoliť aplikácii Morphe použiť Shizuku, na zapnutie týchto odkazov za vás</string>
+    <string name="app_links_shizuku_permission_hint">Povoliť aplikácii Morphe použiť Shizuku na zapnutie týchto odkazov za vás</string>
     <string name="app_links_shizuku_not_running_hint">Spustite Shizuku, aby mohla aplikácia Morphe tieto odkazy zapnúť za vás</string>
     <string name="configure">Konfigurovať</string>
     <string name="patcher_rename_title">Toto nainštaluje klon</string>
@@ -733,7 +733,7 @@ Odinštalovanie trvalo vymaže všetky údaje aplikácie."</string>
     <string name="patcher_storage_permission_dialog_title">Nedá sa získať prístup k ceste na úložisku</string>
     <string name="patcher_incompatible_patcher_title">Aktualizácia je potrebná</string>
     <string name="patcher_incompatible_patcher_description">Zdroj &lt;b&gt;%1$s&lt;/b&gt; vyžaduje patcher &lt;b&gt;%2$s&lt;/b&gt; alebo novší. Aktualizujte Morphe, aby ste ho mohli používať</string>
-    <string name="patcher_storage_permission_description_api30">Jedna alebo viacero možností záplat odkazuje na cesty, ktoré Morphe nemôže čítať. Udeľte prístup k úložisku a ťuknite na tlačidlo, plátanie sa spustí automaticky</string>
+    <string name="patcher_storage_permission_description_api30">Jedna alebo viacero možností záplat odkazuje na cesty, ktoré Morphe nemôže čítať. Udeľte prístup k úložisku a ťuknite na tlačidlo, potom sa plátanie spustí automaticky</string>
     <string name="patcher_storage_permission_description_legacy">Jedna alebo viacero možností záplat odkazuje na cesty, ktoré nie sú prístupné. Aktualizujte cesty v možnostiach záplat a skúste to znova</string>
     <string name="patcher_storage_permission_grant">Udeľte povolenia na prístup k úložisku</string>
     <string name="patcher_storage_permission_denied_warning">Prístup k úložisku bol zamietnutý. Udeľte povolenie na používanie tejto cesty, alebo premiestnite súbory do súkromnej zložky aplikácie</string>
@@ -1369,8 +1369,8 @@ Podrobnosti: %2$s"</string>
     <string name="settings_system_storage_temporary_title">Dočasné súbory</string>
     <string name="settings_system_storage_temporary_description">Pracovné súbory vytvorené počas patchovania</string>
     <string name="settings_system_storage_clear_all">Vymazať všetky cache</string>
-    <string name="settings_system_storage_clear_all_description">Každá vyššie uvedená cache</string>
-    <string name="settings_system_storage_clear_all_confirm">Každá vyššie uvedená cache bude vymazaná. Pôvodné a upravené súbory APK zostanú zachované</string>
+    <string name="settings_system_storage_clear_all_description">Každá vyššie uvedená vyrovnávacia pamäť</string>
+    <string name="settings_system_storage_clear_all_confirm">Každá vyššie uvedená vyrovnávacia pamäť bude vymazaná. Pôvodné a upravené súbory APK zostanú zachované</string>
     <string name="settings_system_storage_cleared">Uvoľnené miesto: %s</string>
     <string name="settings_system_storage_patch_running_warning">Prebieha záplatovanie, ktoré používa tieto súbory. Ich okamžité vymazanie spôsobí zlyhanie</string>
     <string name="settings_system_storage_clear_anyway">Vymazať aj tak</string>

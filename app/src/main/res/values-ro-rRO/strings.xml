@@ -312,7 +312,7 @@
     <string name="home_apk_helper_installed_incompatible">Versiunea instalată nu poate fi modificată</string>
     <string name="home_apk_use_saved_copy">Folosește copia salvată</string>
     <string name="home_apk_use_installed_app">Folosește aplicația instalată</string>
-    <string name="home_apk_use_saved_unsupported">Patch-urile nu acceptă această copie salvată. Patch-area va cere confirmare sau alege un alt APK</string>
+    <string name="home_apk_use_saved_unsupported">Patch-urile nu acceptă această copie salvată. Patch-area va cere confirmare sau alegeți un alt APK</string>
     <string name="home_apk_use_installed_unverified">Nu s-a putut verifica semnătura aplicației instalate, deci este posibil să fie deja patch-uită</string>
     <string name="home_unverified">Neverificat</string>
     <string name="home_install_verification_pending">Verificare instalare…</string>
@@ -1208,7 +1208,7 @@ Dimensiunile imaginilor trebuie să fie următoarele:
     <string name="installer_unavailable_message">Instalatorul preferat (%s) este momentan indisponibil. Puteți remedia problema și reîncerca, sau folosi instalatorul standard</string>
     <!-- Takes the place of the reason once Shizuku was started, above a "Retry" button -->
     <string name="installer_unavailable_ready">Poți reîncerca instalarea</string>
-    <string name="installer_choose_another">Alege un alt instalator</string>
+    <string name="installer_choose_another">Alegeți un alt instalator</string>
     <string name="installer_play_store_warning_title">Instalează ca Play Store?</string>
     <string name="installer_play_store_warning_message">Aplicația modificată va fi înregistrată ca fiind instalată din Google Play Store. Acest lucru poate ajuta serviciile precum Android Auto să o recunoască drept o aplicație din Play Store, dar nu este garantat pentru fiecare aplicație sau dispozitiv. Comportamentul poate varia în funcție de versiunea Android, ROM, marca dispozitivului și verificările specifice aplicației.</string>
     <string name="installer_play_store_warning_risk">Play Store poate oferi actualizări pentru aplicația modificată. Instalarea acelei actualizări va suprascrie APK-ul modificat cu versiunea originală și va elimina modificările. Dacă ți se solicită să actualizezi, atinge meniul cu trei puncte pe pagina Play Store a aplicației și alege \"Dezactivează actualizările\"</string>

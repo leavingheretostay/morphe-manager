@@ -836,7 +836,7 @@ Deinstaliranje će trajno izbrisati sve podatke aplikacije"</string>
     <string name="saved_app_launch_unavailable">Instalirajte aplikaciju prije otvaranja</string>
     <string name="package_name">Naziv paketa</string>
     <string name="failed_to_mount">Nije moguće učitati: %s</string>
-    <string name="failed_to_unmount">Nije moguće isključiti: %s</string>
+    <string name="failed_to_unmount">Nije moguće odmontirati: %s</string>
     <!-- Mini-games -->
     <string name="mini_games">Mini-igre</string>
     <string name="mini_games_description">Brze igre za popunjavanje slobodnog vremena</string>

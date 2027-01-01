@@ -54,7 +54,7 @@
     <!-- Under "Update incomplete" or "Update failed" on the card telling how an update of the sources ended -->
     <plurals name="home_update_failed_sources">
         <item quantity="one">לא ניתן היה לעדכן את המקור %s</item>
-        <item quantity="two">לא ניתן היה לעדכן את %s המקורות</item>
+        <item quantity="two">לא ניתן היה לעדכן %s מקורות</item>
         <item quantity="other">לא ניתן היה לעדכן את %s המקורות</item>
     </plurals>
     <plurals name="home_app_patch_sources_title">

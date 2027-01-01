@@ -221,9 +221,9 @@
     <string name="sources_management_source_blocked_badge">Блоктолгон</string>
     <string name="sources_management_metadata_unavailable">Метамаалымат жок</string>
     <string name="sources_management_bundle_missing_badge">Жүктөлгөн эмес</string>
-    <string name="sources_management_metadata_unavailable_hint">Акыркы чыгарылышын текшерүү мүмкүн болгон жок. Орнотулган пакет менен патчтоо дагы деле иштейт, ал эми кийинки жаңыртуу текшерүүсү кайрадан аракет кылат</string>
+    <string name="sources_management_metadata_unavailable_hint">Акыркы чыгарылышты текшерүү ишке ашкан жок. Орнотулган топтом менен патчтоо дагы деле иштейт, ал эми кийинки жаңыртуу текшерүүсү кайрадан аракет кылат</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Патч пакетин жүктөө мүмкүн болгон жок. Булактын URL дареги ката болушу мүмкүн же файл жок</string>
-    <string name="sources_management_metadata_unavailable_hint_missing_editable">Патч топтомун жүктөө мүмкүн болгон жок. Булак URL-дареги туура эмес болушу мүмкүн же файл жок. Өзгөртүү үчүн басыңыз</string>
+    <string name="sources_management_metadata_unavailable_hint_missing_editable">Патч топтому жүктөлгөн жок. Булак URL-дареги туура эмес болушу мүмкүн же файл жок. Өзгөртүү үчүн басыңыз</string>
     <string name="sources_management_awaits_download_hint">Патч топтому азырынча жүктөлгөн эмес. Жүктөө үчүн басыңыз</string>
     <string name="sources_management_outdated_manager_badge">Morphe колдонмосун жаңыртоо</string>
     <string name="sources_management_outdated_manager_hint">Бул булак %1$s патчери үчүн түзүлгөн, бирок Morphe %2$s патчер %3$s камтыйт. Аны колдонуу үчүн Morphe\'ни жаңыртыңыз</string>
@@ -585,7 +585,7 @@
     <string name="home_app_info_uninstall_title">Бул тиркемени өчүрөсүзбү?</string>
     <string name="home_app_info_uninstall_removes_data">Тиркеме жана анын маалыматтары бул түзүлүштөн өчүрүлөт</string>
     <string name="batch_uninstall_confirm_body">Тандалган колдонмолор түзмөгүңүздөн биротоло өчүрүлөт</string>
-    <string name="batch_delete_confirm_body">Бул түзүлүштөгү тиркемелер алардын маалыматтары менен бирге өчүрүлөт. Сакталган патчтелген жана түп нуска APK файлдары да өчүрүлөт</string>
+    <string name="batch_delete_confirm_body">Бул түзүлүштөгү тиркемелер алардын маалыматтары менен бирге өчүрүлөт. Сакталган патчталган жана түп нуска APK файлдары да өчүрүлөт</string>
     <string name="home_app_info_remove_app_warning">Бул төмөнкүлөрдү биротоло өчүрөт:</string>
     <string name="home_app_info_delete_item_database">Маалымат базасынын жазуусу</string>
     <string name="home_app_info_delete_item_patched_apk">Патчталган APK файлы</string>
@@ -649,7 +649,7 @@
     <string name="root_pre_patch_installer_title">Патч режимин тандаңыз</string>
     <string name="root_pre_patch_installer_description">Сиздин түзмөгүңүздө root мүмкүнчүлүгү бар. Бул колдонмо root mount үчүн патчилсин же стандарттуу орнотулсун, ошону тандаңыз</string>
     <string name="root_pre_patch_installer_mount_title">Root mount режими</string>
-    <string name="root_pre_patch_installer_mount_description">Root mount үчүн патчилгенден кийин, APK тиешелүү сток колдонмонун үстүнө монтирленет. GmsCore талап кылынбайт</string>
+    <string name="root_pre_patch_installer_mount_description">Root mount үчүн патчтайт, андан кийин APK тиешелүү стандарттык колдонмонун үстүнө монтирленет. GmsCore талап кылынбайт</string>
     <string name="root_mount_module_unmount_warning">Эгерде KernelSU\'да \"Модулдарды демейки боюнча монтаждан чыгаруу\" күйгүзүлгөн болсо, KernelSU > Superuser > монтаждаган колдонмо > Profile > Custom бөлүмүн ачып, \"Unmount modules\" функциясын өчүрүңүз. Болбосо, монтаждалган патчтелген APK күчүнө кирбеши мүмкүн, атүгүл Morphe аны монтаждалган деп көрсөтсө да</string>
     <string name="root_pre_patch_installer_standard_title">Стандарттуу орнотуу режими</string>
     <string name="root_pre_patch_installer_standard_description">GmsCore колдоосу менен кадимки APK катары патчилет. Патчилгенден кийин сиздин орноткуч жөндөөлөрүңүз колдонулат</string>
@@ -722,7 +722,7 @@
     <!-- The patched APK is for another kind of device, such as TV or Wear OS, so it may not start on this one -->
     <string name="patcher_built_for_other_device">%s үчүн жасалган, ошондуктан бул жерде иштебеши мүмкүн. Ал түзүлүшкө орнотуу үчүн сактаңыз</string>
     <string name="patcher_installed_conflict_title">Орнотууну алып салуу талап кылынат</string>
-    <string name="patcher_installed_conflict_body">"Morphe патчтелген тиркемелерди түп нускасынан айырмаланган өзүнүн сертификаты менен кол койот. Патчтелген тиркемени орнотуу үчүн Android учурдагы версияны алып салууну талап кылат.
+    <string name="patcher_installed_conflict_body">"Morphe патчталган тиркемелерди түп нускасынан айырмаланган өзүнүн сертификаты менен кол койот. Патчталган тиркемени орнотуу үчүн Android учурдагы версияны алып салууну талап кылат.
 
 Тиркемени алып салуу бардык маалыматтарды биротоло өчүрөт"</string>
     <string name="patcher_install_error_title">Орнотуу катасы</string>
@@ -743,7 +743,7 @@
     <string name="patcher_storage_badge_rejected">Колдонулбайт</string>
     <string name="batch_patch_option_paths_skipped">Патч варианттарынын файлдары жок жана алар өткөрүлүп кетет: %1$s</string>
     <string name="patcher_missing_patches_title">Кээ бир патчтар жок болуп калды</string>
-    <string name="patcher_missing_patches_description">Бул колдонмо үчүн сакталган тандоодо учурда эч бир активдүү булак сунуштабаган патчтар бар. Улантуу патчтарсыз колдонмону патчтайт</string>
+    <string name="patcher_missing_patches_description">Бул колдонмо үчүн сакталган тандоодо азыр эч бир активдүү булак сунуштабаган патчтар бар. Улантсаңыз, колдонмо алардан тышкары патчталат</string>
     <string name="patcher_missing_patches_label">Эми сунушталбайт</string>
     <string name="patcher_option_paths_gone_title">Патч варианттарынын файлдары жок</string>
     <string name="patcher_option_paths_gone_description">Бир же бирден көп патч варианты эми жок болгон файлдарга шилтейт. Аларсыз патчтоо үчүн жолдорду алып салыңыз же файлдарды кайтарып коюп, кайра аракет кылыңыз</string>
@@ -927,7 +927,7 @@
     <!-- Clear glass that bends what is behind it at its edges, like a drop of water -->
     <string name="settings_appearance_glass_liquid">Суюк</string>
     <string name="settings_appearance_glass_liquid_description">Заголовоктордун, панелдердин жана тилкелердин астында калган мазмунду линза сыяктуу ийилтет</string>
-    <string name="settings_appearance_blur_description">Үстүңкү тилкелердин, панелдердин жана билдирүүлөрдүн астындагы мазмунду бүдөмдөтөт</string>
+    <string name="settings_appearance_blur_description">Заголовоктордун, тилкелердин жана панелдердин астында жылып өтүүчү мазмунду бүдөмдөтөт</string>
     <!-- Settings - Appearance Tab - Language Selector -->
     <string name="settings_appearance_app_language">Тиркеменин тили</string>
     <!-- The language that changelogs and patch descriptions, written in English, are translated into -->
@@ -1211,7 +1211,7 @@ morphe_header_custom_dark.png
     <string name="installer_choose_another">Башка орноткучту тандаңыз</string>
     <string name="installer_play_store_warning_title">Play Store катары орнотуу?</string>
     <string name="installer_play_store_warning_message">Патчталган тиркеме Google Play Store\'дон орнотулган катары жазылат. Бул Android Auto сыяктуу кызматтарга аны Play Store тиркемеси катары таанууга жардам берет, бирок бул ар бир тиркеме же түзүлүш үчүн кепилдик берилбейт. Жүрүм-туруму Android версиясына, ROM\'го, түзүлүштүн брендине жана тиркеменин өзгөчө текшерүүлөрүнө жараша айырмаланышы мүмкүн</string>
-    <string name="installer_play_store_warning_risk">Play Store патчилген колдонмо үчүн жаңыртууларды сунушташы мүмкүн. Ал жаңыртууну орнотуу патчилген APK файлын түп нускасы менен алмаштырат жана патчтарды алып салат. Эгер жаңыртуу сунушталса, колдонмонун Play Store баракчасындагы үч чекитти басып, \"Жаңыртууларды өчүрүү\" дегенди тандаңыз</string>
+    <string name="installer_play_store_warning_risk">Play Store патчталган колдонмо үчүн жаңыртууларды сунушташы мүмкүн. Ал жаңыртууну орнотуу патчталган APK файлын түп нускасы менен алмаштырат жана патчтарды алып салат. Эгер жаңыртуу сунушталса, колдонмонун Play Store баракчасындагы үч чекитти басып, \"Жаңыртууларды өчүрүү\" дегенди тандаңыз</string>
     <string name="installer_play_store_warning_continue">Түшүндүм, улантуу</string>
     <string name="installer_play_store_mode">Play Store катары орнотуу</string>
     <string name="installer_play_store_mode_description">Орнотуу булагы катары Google Play Store\'ду белгилейт</string>

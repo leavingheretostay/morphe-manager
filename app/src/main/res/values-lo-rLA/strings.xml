@@ -81,7 +81,7 @@
     <string name="list_sort_name_asc">ຊື່ (A–Z)</string>
     <string name="list_sort_name_desc">ຊື່ (Z–A)</string>
     <string name="home_app_filter_all">ທັງໝົດ</string>
-    <string name="home_app_filter_not_patched">ຍັງບໍ່ໄດ້ປັບແກ້</string>
+    <string name="home_app_filter_not_patched">ຍັງບໍ່ໄດ້ Patch</string>
     <string name="home_app_filter_installed_not_patched">ຕິດຕັ້ງແລ້ວ, ແຕ່ບໍ່ໄດ້ປັບປຸງ</string>
     <string name="home_app_filter_clones">ຕົວໂຄລນ</string>
     <string name="home_app_grouping_none">ບໍ່ມີ</string>
@@ -1040,7 +1040,7 @@ Patch ຈະບໍ່ໄດ້ຮັບຜົນກະທົບ: ໃຫ້ເປ
     <string name="settings_advanced_external_batch_patch">ອະນຸຍາດໃຫ້ມີຕົວກະຕຸ້ນພາຍນອກ</string>
     <string name="settings_advanced_external_batch_patch_description">ອະນຸຍາດໃຫ້ແອັບອັດຕະໂນມັດເລີ່ມການປັບແກ້ແບບກຸ່ມ</string>
     <string name="settings_appearance_games_button">ປຸ່ມເກມ</string>
-    <string name="settings_appearance_games_button_description">ສະແດງປຸ່ມໄປຫາເກມຍ່ອຍໃນຂະນະທີ່ກຳລັງແພັດຊ໌ ແລະ ໃນໜ້າຜົນລັດ</string>
+    <string name="settings_appearance_games_button_description">ສະແດງປຸ່ມໄປຫາເກມຍ່ອຍໃນຂະນະທີ່ກຳລັງ patch ແລະ ໃນໜ້າຜົນລັດ</string>
     <string name="external_batch_patch_title">ເລີ່ມຕົ້ນການແພັດແບບກຸ່ມບໍ?</string>
     <string name="external_batch_patch_description">%s ຕ້ອງການໃຫ້ Morphe ແພັດ ແລະ ຕິດຕັ້ງແອັບ</string>
     <string name="external_batch_patch_trust_caller">ອະນຸຍາດແອັບນີ້ສະເໝີ</string>

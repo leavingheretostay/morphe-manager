@@ -130,7 +130,7 @@
         <item quantity="other">যেতিয়ালৈকে ইয়াৰ এনেকুৱা APK নাপায় য\'ৰ পৰা সেইবোৰৰ পেচ কৰিব পৰা যায়, তেতিয়ালৈকে %s এপবোৰ বাদ দিয়া হ\'ব</item>
     </plurals>
     <plurals name="batch_queue_pending_count">
-        <item quantity="one">কিউতত %s টা এপ আছে</item>
+        <item quantity="one">কিউত %s টা এপ আছে</item>
         <item quantity="other">কিউতত %s টা এপি আছে</item>
     </plurals>
     <plurals name="home_alerts_snoozed_count">

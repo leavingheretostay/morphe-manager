@@ -569,7 +569,7 @@ Parandatud rakendust ei installita siia. Vali selle asemel selle seadme jaoks eh
     <string name="batch_patch_nothing_outdated">Kõik paigatud rakendused on ajakohased</string>
     <string name="batch_queue_add_action">Lisa järjekorda</string>
     <string name="batch_queue_app_added">%s lisatud järjekorda</string>
-    <string name="batch_queue_app_already_added">%s on juba järjekoras</string>
+    <string name="batch_queue_app_already_added">%s on juba järjekorras</string>
     <string name="batch_queue_finished_unseen">Kontrollige esmalt lõpetatud järjekorda ja lisage seejärel uusi rakendusi</string>
     <string name="batch_queue_pending_subtitle">Puuduta ülevaatamiseks ja alustamiseks</string>
     <string name="batch_queue_clear_title">Kas tühjendada järjekord?</string>
@@ -716,7 +716,7 @@ Parandatud rakendust ei installita siia. Vali selle asemel selle seadme jaoks eh
     <string name="patcher_conflict_title">Paketi konflikt</string>
     <string name="patcher_conflict_hint">Paigaldatud rakendus on allkirjastatud teise võtmega, seega ei saa Android seda uuendada. Eemalda see esmalt. See kustutab rakenduse andmed</string>
     <!-- "%1$s" is where the setting is, such as "Settings > Signing key", built from the names on those screens. -->
-    <string name="patcher_conflict_other_key_hint">Paigaldatud rakendus näib olevat juba paigatud, kuid teise allkirjavõtme abil. Andmete säilitamiseks importige see võtme jaotisse %1$s ja paigake uuesti. Ilma võtmetta eemaldage rakendus esmalt. See kustutab selle andmed</string>
+    <string name="patcher_conflict_other_key_hint">Paigaldatud rakendus näib olevat juba paigatud, kuid teise allkirjavõtmega allkirjastatuna. Andmete säilitamiseks importige see võti jaotisse %1$s ja paigake uuesti. Ilma võtmeta eemaldage rakendus esmalt. See kustutab selle andmed</string>
     <string name="patcher_conflict_newer_hint">Android ei saa asendada paigaldatud rakendust vanema versiooniga. Andmete säilitamiseks paigake sama või uuema versiooni või eemaldage rakendus esmalt</string>
     <string name="patcher_conflict_key_installed">Paigaldatud võtme</string>
     <!-- The patched APK is for another kind of device, such as TV or Wear OS, so it may not start on this one -->
@@ -943,7 +943,7 @@ Rakenduse eemaldamine kustutab kõik rakenduse andmed jäädavalt"</string>
     <string name="settings_appearance_greeting_phrases_subtitle">Kuvab tervitussõnumi</string>
     <string name="settings_appearance_repatch_notice">Uuesti paikamise teavitus</string>
     <string name="settings_appearance_repatch_notice_description">Kuvab teavituse, kui parandatud rakendusi saab uuendada</string>
-    <string name="settings_appearance_swipes">Kaardi pühkimine</string>
+    <string name="settings_appearance_swipes">Kaardi libistamised</string>
     <string name="settings_appearance_swipes_description">Valige, mida rakenduskaardi pühkimine vastavalt suunale teeb, ja proovige seda siis sellel kaardil</string>
     <string name="settings_appearance_swipes_left">Pühi vasakule</string>
     <string name="settings_appearance_swipes_right">Pühi paremale</string>
@@ -952,12 +952,12 @@ Rakenduse eemaldamine kustutab kõik rakenduse andmed jäädavalt"</string>
     <string name="home_swipe_patches_description">Kuvab rakenduse jaoks saadaval olevad pätšid</string>
     <string name="home_swipe_whats_new_description">Kuvab pätšitud rakenduse pätši märkused</string>
     <string name="home_swipe_patch_description">Alustab rakenduse pätšimist või ehitab selle uuesti, kui see on juba pätšitud</string>
-    <string name="home_swipe_queue_description">Lisab rakenduse masspaikamise järjekorda, mis ootab avakuval, kuni käivitate selle</string>
+    <string name="home_swipe_queue_description">Lisab rakenduse partiide järjekorda, mis ootab avakuval, kuni alustate</string>
     <string name="home_swipe_open_description">Avab rakenduse, kui see on installitud</string>
     <string name="home_swipe_reinstall_description">Installib salvestatud pätšitud APK-faili uuesti pärast rakenduse eemaldamist</string>
     <string name="home_swipe_sources_description">Valib, millised allikad rakendust pätšivad</string>
     <string name="home_swipe_hide_description">Peidab kaardi avalehelt</string>
-    <string name="home_swipe_delete_description">Kustutab paigatud rakenduse seadmest ja Morphe\'st</string>
+    <string name="home_swipe_delete_description">Kustutab parandatud rakenduse seadmest ja Morphe\'st</string>
     <string name="home_swipe_switch_page_description">Liigub järgmisele lehele, samal viisil kui pühkimine kaartide kõrvalt</string>
     <string name="home_swipe_none_description">Hoiab kaardi paigal, et midagi ei käivitaks kogemata</string>
     <string name="settings_appearance_more_apps_card">Kaart \'Rohkem rakendusi\'</string>
@@ -1194,7 +1194,7 @@ Piltide mõõdud peavad olema järgmised:
     <string name="installer_status_shizuku_unsupported">Installitud Shizuku versioon ei ole toetatud</string>
     <string name="installer_action_open_shizuku">Ava Shizuku</string>
     <string name="installer_hint_generic">Installimine ebaõnnestus. Proovi uuesti või vali teine installija</string>
-    <string name="installer_hint_conflict_system">Selle paketi nimega on installitud süsteemirakendus ja süsteemirakendusi ei saa kustutada. Paigake see omaenda paketi nime alla või kasutage root-õigustega ühendamist</string>
+    <string name="installer_hint_conflict_system">Selle paketi nimega on installitud süsteemirakendus ja süsteemirakendusi ei saa kustutada. Paigake see omaenda paketi nime alla või haakige see root-õigustega</string>
     <string name="installer_hint_conflict_elsewhere">Teise digitaalse allkirjaga koopia sellest rakendusest on installitud teise seadme kasutaja või teise profiili, näiteks tööprofiili või privaatse ala, alla. See võib olla ka selline, mis on eemaldatud, kuid mille andmed on alles jäetud. Jätkamiseks eemaldage see koopia</string>
     <string name="installer_hint_conflict_permissions">Need rakendused jagavad selle rakendusega lube ja on allkirjastatud teisiti: %s. Kustutage need või paigake see rakendus omaenda paketi nime alla</string>
     <string name="installer_hint_conflict_permissions_unremovable">Need rakendused jagavad selle rakendusega õigusi ja on allkirjastatud erinevalt: %s. Mõneid ei saa siit uninstallida, seega paigandage see rakendus omaenda paketi nime alla</string>

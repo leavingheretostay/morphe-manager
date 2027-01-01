@@ -330,7 +330,7 @@
     <string name="home_download_instructions_step2_generic">Rûpelê berjêr bigerîne û bişkoja daxistinê ya wê bitikîne</string>
     <string name="home_download_instructions_step2_variant">Rûpelê berjêr bigerîne û bişkoja daxistinê ya &lt;b&gt;guhertoya APK&lt;/b&gt; ya jorîn bitikîne</string>
     <string name="home_download_instructions_step2_search">Netîceyek lêgerînê ji malpereke ku hûn pê bawer in vekin</string>
-    <string name="home_download_instructions_step2_search_note">Morphe nikare ji bo van malperan garantiyê bide. Yên ku li şûna pelekê APK firoşgeha xwe ya sepanan pêşkêş dikin derbas bikin</string>
+    <string name="home_download_instructions_step2_search_note">Morphe nikare ji bo van malperan garantiyê bide. Yên ku li şûna pelekê APK firoşgeha xwe ya appan pêşkêş dikin derbas bikin</string>
     <string name="home_download_instructions_step3_search">Li ser wê malperê, APKya versiyona &lt;b&gt;%s&lt;/b&gt; daxe, ne ya herî nû</string>
     <string name="home_download_instructions_step3_search_any">Li ser wê malperê, APKya appê daxe. &lt;b&gt;Her versiyonek&lt;/b&gt; dikare were patchkirin</string>
     <string name="home_download_instructions_step2_github">Di bin &lt;b&gt;Assets&lt;/b&gt; ya berbelavkirina &lt;b&gt;%s&lt;/b&gt; de, pelê ku bi &lt;b&gt;.apk&lt;/b&gt; bidawî dibe bitikîne</string>
@@ -498,7 +498,7 @@ Bernameya patchkirî li vir nayê sazkirin. Li şûma wê, APKyeke ku ji bo vê 
     <string name="adaptive_icon_creation_failed">Çêkirina îkona adaptîv têk çû</string>
     <string name="adaptive_icon_guide">Rêbernameya çêkirina îkonê</string>
     <string name="adaptive_icon_guide_png_title">PNGeke bi paşbingeha şefaf bikar bîne</string>
-    <string name="adaptive_icon_guide_png_body">Logoyek li ser paşbingehek şefaf herî baş dixebite, ku rengê paşbingehê li jêr tê hilbijartin. Wêneyek bêyî şefafiyê li şûna wê hemû îkonê tije dike, û piştî wê îkonên temayê û agahdariyê logo ya Morphe diparêzin.</string>
+    <string name="adaptive_icon_guide_png_body">Logoyek li ser paşbingehek şefaf herî baş dixebite, ku rengê paşbingehê li jêr tê hilbijartin. Wêneyek bêyî şefafiyê li şûna wê hemû îkonê tije dike, û wê hingê îkonên temayê û agahdariyê logoya Morphe diparêzin.</string>
     <string name="adaptive_icon_guide_safe_zones_title">Herêmên ewle</string>
     <string name="adaptive_icon_guide_safe_zones_body">Xetê derve şêweyê îkona launcherê ya we nîşan dide, û her tiştê derve ji wê tê birîn. Launcherên din şêweyên din bikar tînin, lewma hûrguliyên girîng di nav xwerêya xêzkirî de bihêlin, ku her şêweyeke îkonê wê nîşan dide.</string>
     <string name="adaptive_icon_guide_notification_title">Îkona agahdariyê</string>
@@ -1040,7 +1040,7 @@ Patch ne bandor in: ji bo her çavkaniyê di lîsteya çavkaniyên patch de patc
     <string name="settings_advanced_external_batch_patch">Destpêkirina ji derve bihêle</string>
     <string name="settings_advanced_external_batch_patch_description">Rê dide appên otomasyonê ku patchkirina komî dest pê bikin</string>
     <string name="settings_appearance_games_button">Bişkoja Lîstikan</string>
-    <string name="settings_appearance_games_button_description">Bişkojekê ya lîstikên piçûk di dema patching û li ser encaman nîşan dide</string>
+    <string name="settings_appearance_games_button_description">Bişkojekê ji bo lîstikên piçûk nîşan dide dema patchkirinê û li ser encaman</string>
     <string name="external_batch_patch_title">Dest bi patchkirina batchê bike?</string>
     <string name="external_batch_patch_description">%s dixwaze Morphe appan patch bike û saz bike</string>
     <string name="external_batch_patch_trust_caller">Her dem vê appê bawer bike</string>
@@ -1109,33 +1109,33 @@ Patch ne bandor in: ji bo her çavkaniyê di lîsteya çavkaniyên patch de patc
     <string name="settings_advanced_patch_options_custom_branding_app_icon_description">Îkona ku app pê tê patchkirin, her wiha li wan deran tê bikaranîn ku piştre nayê guhertin, wek Android Auto</string>
     <string name="settings_advanced_patch_options_custom_branding_app_icon_needs_folder">Îkona sepanê ya xwerû hewceyî peldankek bi wêneyên îkonan e.</string>
     <string name="settings_advanced_patch_options_custom_branding_custom_icon">Îkona taybet</string>
-    <string name="settings_advanced_patch_options_custom_branding_custom_icon_instruction">"Folder ku wêneyan hene ku wekî ikonê bikaribin serdest bikin.
+    <string name="settings_advanced_patch_options_custom_branding_custom_icon_instruction">"Folderek bi wêneyan ku wekî ikona xwerû were bikaranîn.
 
-Folder divê yek an zêdetir ji folderên jêrîn bicive, li gorî DPI yê alavê:
+Folder divê yek an zêdetir ji van folderan hebe, li gorî DPI ya amûrê:
 - mipmap-mdpi
 - mipmap-hdpi
 - mipmap-xhdpi
 - mipmap-xxhdpi
 - mipmap-xxxhdpi
 
-Her du folderan divê hemû pelên jêrîn bicive:
+Her yek ji van folderan divê hemû van pelan hebe:
 morphe_adaptive_background_custom.png
 morphe_adaptive_foreground_custom.png
 
-Mezinahiyên wêneyan divê wiha be:
+Mezinahiyên wêneyan divê wiha bin:
 - mipmap-mdpi: 108x108 px
 - mipmap-hdpi: 162x162 px
 - mipmap-xhdpi: 216x216 px
 - mipmap-xxhdpi: 324x324 px
 - mipmap-xxxhdpi: 432x432 px
 
-Bi dilxwazî, folder ku pelê monochrome ikonê heye:
+Bi dilxwazî, di 'drawable' de pelek ikona monochrome heye:
 morphe_adaptive_monochrome_custom.xml
 
-Bi dilxwazî, ikonê ragihîner di yek ji formatên jêrîn de heye:
-- XML vector drawable di 'drawable':
+Bi dilxwazî, ikona ragihîner di yek ji formatên jêrîn de heye:
+- XML vector drawable di 'drawable' de:
   morphe_notification_icon_custom.xml
-- PNG raster images di 'drawable-dpi' folders:
+- PNG raster images di folderên 'drawable-dpi' de:
   drawable-mdpi/morphe_notification_icon_custom.png (24x24 px)
   drawable-hdpi/morphe_notification_icon_custom.png (36x36 px)
   drawable-xhdpi/morphe_notification_icon_custom.png (48x48 px)
@@ -1255,7 +1255,7 @@ Detay: %2$s"</string>
     <string name="installer_shizuku_error_downgrade">Android vê blok kir ji ber ku ewê aplikasyona hatî saz kirin kêm bike</string>
     <string name="installer_shizuku_error_signature">Android vê blok kir ji ber ku aplikasyona hatî saz kirin îmzayek cûda heye</string>
     <string name="installer_shizuku_error_invalid_apk">Android nikaribû vê APKê bixwîne</string>
-    <string name="installer_shizuku_error_user_profile">Sîstem vê saz kirinê blok kir. Li ser Xiaomi û cîhazên mîna wê, \"Sazkirin bi USB\" di vebijarkên pêşkeftî de vekin. Li ser profîlek kar, saz kirin dikare bi polîtîkayê were sînordar kirin</string>
+    <string name="installer_shizuku_error_user_profile">Sîstem vê saz kirinê blok kir. Li ser Xiaomi û cîhazên mîna wê, \"Sazkirin bi USB\" di vebijarkên pêşkeftî de veke. Li ser profîlek kar, saz kirin dikare bi polîtîkayê were sînordar kirin</string>
     <!-- Settings - System Tab - Performance Section -->
     <string name="settings_system_battery_optimization">Xweşbînkirina bataryayê</string>
     <string name="settings_system_battery_optimization_description">Dema app li paşperdê be, patcher dimeşe</string>
@@ -1372,7 +1372,7 @@ Detay: %2$s"</string>
     <string name="settings_system_storage_clear_all_description">Her cache\'ekî ku li jor hat listedkirin</string>
     <string name="settings_system_storage_clear_all_confirm">Her cacheyê li jor dê were paqijkirin. APKyên orjînal û yên patchkirî tên parastin</string>
     <string name="settings_system_storage_cleared">%s hat azadkirin</string>
-    <string name="settings_system_storage_patch_running_warning">Patchek dixebite û van faylan bikar tîne. Paqijkirina wan niha dibe sedema têkçûnê</string>
+    <string name="settings_system_storage_patch_running_warning">Patchek dixebite û van pelan bikar tîne. Paqijkirina wan niha dibe sedema têkçûnê</string>
     <string name="settings_system_storage_clear_anyway">Her wiha paqij bike</string>
     <string name="settings_system_storage_nothing_to_clear">Tiştek tune ye ku were paqijkirin</string>
     <string name="settings_system_storage_open_app_info_title">Depoya appa Android veke</string>
@@ -1712,7 +1712,7 @@ Detay: %2$s"</string>
     <string name="onboarding_signing_key_desc">Kîla ku appên te yên patchkirî îmze dike back up bike. Bêyî wê, ew tenê piştî ku hatin jêbarkirin dikarin werin nûkirin</string>
     <string name="onboarding_swipe_title">Tevgerên swipe</string>
     <string name="onboarding_swipe_desc">Ji bo dîtina patchên berdest li ser kartê pêşî biçipe. Ji bo veşartina kartê ji ekranê biçîpe çepê</string>
-    <string name="onboarding_swipe_custom_desc">Karta appekê bi xişandin ji bo çalakiyên bilez. Di Settings de, di bin Appearance de hilbijêre ku her alî çi bike</string>
+    <string name="onboarding_swipe_custom_desc">Karta appekê bi xişandin ji bo çalakiyên bilez. Di Mîhengan de, di bin Xuyabûnê de hilbijêre ku her alî çi bike</string>
     <string name="onboarding_settings_desc">Morphe xweş bike: xuya, vebijarkên pêşkeftî, û amûrên sîstemê</string>
     <string name="onboarding_sources_patches_desc">Bitikîne ku hemû patchên vê çavkaniyê bibînî</string>
     <string name="onboarding_sources_version_desc">Têke bin serî de dîtina guhertoyên vê çavkaniyê</string>
@@ -1722,7 +1722,7 @@ Detay: %2$s"</string>
     <string name="onboarding_expert_mode_desc">Moda Pispor</string>
     <!-- Translate "System" the same way as the System settings tab -->
     <string name="onboarding_system_installer_desc">Hilbijêre ka çawa appên patchkirî werin sazkirin: standard, root mount, an Shizuku</string>
-    <string name="onboarding_system_file_picker_desc">Çalak bike da ku bikaribîne gerstêrka pelan a bingehîn lê hûn hilbijêrin APKan an keystoreyan</string>
+    <string name="onboarding_system_file_picker_desc">Çalak bike da ku dema APK an keystore hilbijêrî, li şûna hilbijêrê sîstemê gerstêrka pelên bingehîn bikar bîne</string>
     <!-- Tour prompt dialog shown after first successful patch install -->
     <string name="tour_prompt_title">Gerîşta bilez a taybetmendiyan</string>
     <string name="tour_prompt_desc">Dixwazî gerîşka taybetmendiyên sereke yên Morphe bikî?</string>

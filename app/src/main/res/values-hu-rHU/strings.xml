@@ -64,7 +64,7 @@
     <string name="home_source_updates_title">Módosításfrissítések érhetők el</string>
     <string name="home_source_updates_subtitle">Koppints a letöltéshez</string>
     <string name="home_repatch_available_subtitle">Új javítások vagy alkalmazásverziók</string>
-    <string name="home_repatch_available_add_subtitle">Koppints a sorba helyezéshez</string>
+    <string name="home_repatch_available_add_subtitle">Koppintson a sorba helyezéshez</string>
     <string name="home_update_incomplete">A frissítés nem fejeződött be</string>
     <string name="home_update_error">A frissítés sikertelen</string>
     <string name="home_update_error_subtitle">Hiba történt a források frissítése közben</string>
@@ -72,7 +72,7 @@
     <string name="home_update_success">A források frissítése befejeződött</string>
     <string name="home_update_success_subtitle">A forrásaid naprakészek</string>
     <string name="home_sources_are_loading">Források betöltése...</string>
-    <string name="home_sources_no_patches">Az engedélyezett források egyikében sincsenek foltok</string>
+    <string name="home_sources_no_patches">Az engedélyezett források egyike sem tartalmaz módosításokat</string>
     <string name="home_search_apps">Alkalmazások keresése</string>
     <string name="list_options_title">Rendezés és szűrés</string>
     <string name="list_options_state_description">Rendezés: %1$s, szűrés: %2$s</string>
@@ -1191,7 +1191,7 @@ A képek méretei a következőknek kell lenniük:
     <string name="mount_stock_mismatch_message">A telepített alkalmazás nem az eredeti. Válassza ki az eredeti APK-t, vagy telepítse újra a gyári verziót, majd próbálja meg újra a csatolást</string>
     <string name="mount_downgrade_title">Régebbi verzió telepítése?</string>
     <string name="mount_downgrade_message">A %1$s %2$s telepítve van. A patch alkalmazása a régebbi %3$s verziót telepíti rá, az alkalmazás adatainak megőrzésével</string>
-    <string name="mount_downgrade_notice">Az újabb verzió által mentett adatokat nem lehet megnyitni a régebbi verzióban, és az alkalmazás összeomlhat az indításkor, amíg az adatokat töröljük</string>
+    <string name="mount_downgrade_notice">Az újabb verzió által mentett adatokat nem lehet megnyitni a régebbi verzióban, és az alkalmazás az indításkor összeomolhat, amíg az adatait nem törlik</string>
     <string name="installer_status_shizuku_unsupported">A telepített Shizuku verzió nem támogatott</string>
     <string name="installer_action_open_shizuku">Shizuku megnyitása</string>
     <string name="installer_hint_generic">A telepítés sikertelen volt. Próbáld újra, vagy válts egy másik telepítőre</string>
@@ -1319,7 +1319,7 @@ Részletek: %2$s"</string>
     <string name="settings_system_auto_backup_folder_name">Morphe biztonsági másolatok</string>
     <string name="settings_system_auto_backup_folder_failed">Nem sikerült használni ezt a mappát: %s</string>
     <string name="settings_system_auto_backup_interval">Mentés gyakorisága</string>
-    <string name="settings_system_auto_backup_signing_key">Aláírási kulcs mentése</string>
+    <string name="settings_system_auto_backup_signing_key">Aláírási kulcs belefoglalása</string>
     <string name="settings_system_auto_backup_signing_key_description">Menti a módosított alkalmazásokat aláíró kulcsot a beállítások mellé</string>
     <string name="settings_system_auto_backup_signing_key_warning_title">Mentjük az aláírási kulcsot?</string>
     <string name="settings_system_auto_backup_signing_key_warning_message">Bárki, aki hozzájut ehhez a fájlhoz, aláírhat olyan frissítéseket, amelyek felülírják a módosított alkalmazásaidat. Tartsd a mappát privátnak, és oszd meg csak a saját eszközeiddel</string>
@@ -1443,7 +1443,7 @@ Részletek: %2$s"</string>
     <string name="settings_system_apk_download_helper_open_directly">Segítő azonnali megnyitása</string>
     <string name="settings_system_apk_download_helper_open_directly_description">Átlépi a letöltési útmutatót, és megnyitja a megbízható segítőt</string>
     <string name="settings_system_apk_download_helper_auto_batch">APK-k automatikus letöltése csomagban</string>
-    <string name="settings_system_apk_download_helper_auto_batch_description">Ellenőrzi a sorban álló összes alkalmazást a foltok által támogatott legújabb verzió tekintetében, és letölti az első megbízható segédprogrammal, ha az hiányzik vagy elavult</string>
+    <string name="settings_system_apk_download_helper_auto_batch_description">Ellenőrzi a sorban álló összes alkalmazást a módosítások által támogatott legújabb verzió tekintetében, és letölti az első megbízható segédprogrammal, ha az hiányzik vagy elavult</string>
     <string name="settings_system_apk_download_helper_auto_unverifiable">Ellenőrizetlen APK-k automatikus letöltése</string>
     <string name="settings_system_apk_download_helper_auto_unverifiable_description">Az olyan APK-kat is letölti, amelyek aláírását a Morphe nem tud ellenőrizni, így a módosított fájlok nem lesznek észrevehetők</string>
     <!-- File Picker -->
@@ -1713,7 +1713,7 @@ Részletek: %2$s"</string>
     <string name="onboarding_signing_key_desc">Biztosítson biztonsági mentést az aláíró kulcsról, amellyel módosított alkalmazásait jelöli. Enélkül csak az alkalmazások eltávolítása után frissíthetők</string>
     <string name="onboarding_swipe_title">Csúsztatásos gesztusok</string>
     <string name="onboarding_swipe_desc">Csúsztass jobbra egy alkalmazáskártyán a rendelkezésre álló patchekért. Csúsztass balra, hogy elrejtsd a kártyát a kezdőképernyőről</string>
-    <string name="onboarding_swipe_custom_desc">Húzza el egy alkalmazás kártyáját a gyors műveletekért. Válassza ki a Beállítások > Megjelenés menüben, hogy az egyes irányok mit tegyenek</string>
+    <string name="onboarding_swipe_custom_desc">Húzza el az alkalmazáskártyát a gyors műveletekhez. Az egyes irányok funkcióit a Beállítások > Megjelenés menüben választhatja ki</string>
     <string name="onboarding_settings_desc">A Morphe testreszabása: megjelenés, haladó beállítások és rendszereszközök</string>
     <string name="onboarding_sources_patches_desc">Érintsd meg a forrásból elérhető összes patch megtekintéséhez</string>
     <string name="onboarding_sources_version_desc">Érintsd meg a verziót a forráshoz tartozó teljes változási napló megtekintéséhez</string>

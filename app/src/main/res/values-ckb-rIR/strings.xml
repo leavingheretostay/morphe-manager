@@ -723,9 +723,9 @@
     <!-- The patched APK is for another kind of device, such as TV or Wear OS, so it may not start on this one -->
     <string name="patcher_built_for_other_device">بۆ %s دروستکراوە، بۆیە ڕەنگە لێرە دەستپێنەکات. بۆ ئەوەی لەسەر ئەو ئامێرە دایبنێیت، پاشکەوتی بکە</string>
     <string name="patcher_installed_conflict_title">سڕینەوەی دامەزراندن پێویستە</string>
-    <string name="patcher_installed_conflict_body">"Morphe ئەپە پینەکراوەکان بە بڕوانامەی تایبەت بە خۆی واژۆ دەکات، کە جیاوازە لە بنەڕەتی. ئەندرۆید پێویستی بە سڕینەوەی وەشانی ئێستا هەیە پێش ئەوەی کاربەرنامە پینەکراوەکە دابمەزرێنێت.
+    <string name="patcher_installed_conflict_body">"Morphe ئەپە پاتچکراوەکان بە بڕوانامەی خۆی واژۆ دەکات، کە لە بنەڕەتییەکە جیاوازە. ئەندرۆید پێویستی بە لابردنی وەشانی ئێستای هەیە پێش ئەوەی ئەپە پاتچکراوەکە دابمەزرێنرێت.
 
-هەڵوەشاندنەوەی داتای ئەپ بە هەمیشەیی دەسڕێتەوە"</string>
+لابردنەکە بە هەمیشەیی هەموو داتای ئەپەکە دەسڕێتەوە"</string>
     <string name="patcher_install_error_title">هەڵەی دامەزراندن</string>
     <string name="patcher_mount_error_title">هەڵەی بەستن</string>
     <string name="patcher_install_error_subtitle">هەوڵی سڕینەوە و دووبارە دامەزراندن بدە</string>
@@ -749,7 +749,7 @@
     <string name="patcher_option_paths_gone_title">فایلەکانی بژاردەی پاتچ ون بوون</string>
     <string name="patcher_option_paths_gone_description">یەک یان زیاتر لە بژاردەکانی پاتچ ئاماژە بە فایلێک دەکەن کە ئیتر لەوێ نییە. ڕێگەی گەیشتن لابدە بۆ ئەوەی بێ ئەوان پاتچ بکەیت، یان فایلەکان بگەڕێنەوە و دووبارە هەوڵ بدەرەوە</string>
     <string name="patcher_option_paths_rejected_title">ناتوانرێت فایلەکانی بژاردەی پاتچ بەکاربهێنرێن</string>
-    <string name="patcher_option_paths_rejected_description">یەکێک یان زیاتر لە بژاردەکانی پاتچ ئاماژە دەکەن بۆ فایلی کە نەماون یان ئەوەی پینەکە داوای دەکات تێدا نییە. ڕێگاکانی پاتچەکە لابدە، یان فایلەکان چاک بکە وەک لە ڕێنماییەکانی بژاردەکەدا باس کراوە و دووبارە هەوڵ بدەرەوە</string>
+    <string name="patcher_option_paths_rejected_description">یەکێک یان زیاتر لە بژاردەکانی پاتچ ئاماژە دەکەن بۆ ئەو فایلانەی کە نەماون یان ئەوەیان تێدا نییە کە پاتچەکە داوای دەکات. ڕێگاکانی پاتچەکە لابدە، یان فایلەکان چاک بکە وەک لە ڕێنماییەکانی بژاردەکەدا باس کراوە و دووبارە هەوڵ بدەرەوە</string>
     <string name="patcher_option_paths_clear">ڕێگەی گەیشتنەکان لابدە و بەردەوام بە</string>
     <string name="patcher_storage_permission_hint">ئامۆژگاری: فایلەکان بگوازەوە بۆ /Android/data/app.morphe.manager/files/ - پێویست بە مۆڵەتی زیادە ناکات</string>
     <!-- Patcher Screen - Patcher Steps -->
@@ -778,7 +778,7 @@
     <string name="patcher_stop_title">ڕاگرتنی پاتچکردن؟</string>
     <string name="patcher_stop_discards">ئەو پێشکەوتنەی تا ئێستا هەبووە فەرامۆش دەکرێت و هیچ شتێک دامەزراندراو نابێت</string>
     <!-- Keeps the run going, the way out of a dialog that asks whether to stop it -->
-    <string name="patcher_keep_patching">بەردەوامی پاتچکردن</string>
+    <string name="patcher_keep_patching">بەردەوامبە لە پاتچکردن</string>
     <!-- Patcher Screen - Patcher Messages -->
     <string name="patcher_message_1">گۆڕینی کاربەرنامەکەت بۆ شتێکی نایاب… 🏆</string>
     <string name="patcher_message_2">فێرکردنی فێڵێکی نوێ بۆ ئەپە کۆنەکان… 🎩</string>
@@ -1324,7 +1324,7 @@ morphe_header_custom_dark.png
     <string name="settings_system_auto_backup_signing_key_warning_title">کلیلى واژۆکردن بەکاپبگیرێت؟</string>
     <string name="settings_system_auto_backup_signing_key_warning_message">هەر کەسێک ئەم فایلە دەست بکەوێت دەتوانێت نوێکارییەکان واژۆ بکات کە لەسەر ئەپەکانی دەستکاریکراوت دایبگیرێت. فۆڵدەرەکە بە نهێنی بهێڵە و تەنها لەگەڵ ئامێرەکانی خۆتدا بەشی بکە</string>
     <string name="settings_system_auto_backup_footer">کۆپییەک پاشکەوت دەکرێت کاتێک دوای گۆڕینی شتێک Morphe جێدەهێڵیت. نوێترین %s دەپارێزرێن</string>
-    <string name="settings_system_auto_backup_failed">دوایین بەکاپگرتن نەتوانرا پاشەکەوت بکرێت. فۆڵدەرەکە دووبارە هەڵبژێرە</string>
+    <string name="settings_system_auto_backup_failed">دوایین پاشەکەوتکردن نەتوانرا خەزن بکرێت. فۆڵدەرەکە دووبارە هەڵبژێرە</string>
     <string name="settings_system_import_manager_settings_fail">هاوردەکردنی ڕێکخستنەکانی Morphe سەرکەوتوو نەبوو: %s</string>
     <string name="settings_system_import_manager_settings_success">ڕێکخستنەکانی Morphe هاوردە کران</string>
     <string name="settings_system_import_manager_settings_mode_title">هاوردەکردنی ڕێکخستنەکانی Morphe</string>

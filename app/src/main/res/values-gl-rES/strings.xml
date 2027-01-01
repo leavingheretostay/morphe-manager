@@ -746,7 +746,7 @@ A desinstalación borrará permanentemente todos os datos da aplicación"</strin
     <string name="patcher_missing_patches_description">A selección gardada para esta aplicación nomea parches que ningunha fonte habilitada ofrece xa. Continuar aplicará os parches á aplicación sen eles</string>
     <string name="patcher_missing_patches_label">Xa non se ofrece</string>
     <string name="patcher_option_paths_gone_title">Faltan os ficheiros de opcións do parche</string>
-    <string name="patcher_option_paths_gone_description">UnUnha ou máis opcións de parche apuntan a ficheiros que xa non están. Elimina as rutas para parchear sen eles, ou recoloca os ficheiros e tenta de novo</string>
+    <string name="patcher_option_paths_gone_description">Unha ou máis opcións de parche apuntan a ficheiros que xa non están. Elimina as rutas para parchear sen eles, ou recoloca os ficheiros e tenta de novo</string>
     <string name="patcher_option_paths_rejected_title">Non se poden usar os ficheiros de opcións do parche</string>
     <string name="patcher_option_paths_rejected_description">Unha ou máis opcións do parche apuntan a ficheiros que faltan ou que non teñen o que o parche solicita. Elimina as rutas para parchear sen eles, ou correxe os ficheiros segundo describen as instrucións da opción e tenta de novo</string>
     <string name="patcher_option_paths_clear">Eliminar as rutas e continuar</string>
@@ -1189,14 +1189,14 @@ As dimensións da imaxe deben ser as seguintes:
     <string name="mount_stock_restore_failed_message">Android rexeitou o APK orixinal gardado. Instala a versión de fábrica correspondente e intenta montar de novo</string>
     <string name="mount_stock_mismatch_message">A aplicación instalada non é a orixinal. Escolla o APK orixinal ou reinstale a versión de fábrica, e logo intente montar de novo</string>
     <string name="mount_downgrade_title">Instalar unha versión máis antiga?</string>
-    <string name="mount_downgrade_message">%1$s %2$s está instalado. Ao montar este parche instálase a versión máis antiga %3$s sobre el e mantense os datos da aplicación</string>
+    <string name="mount_downgrade_message">%1$s %2$s está instalado. Ao montar este parche instálase a versión máis antiga %3$s sobre ela e mantense os datos da aplicación</string>
     <string name="mount_downgrade_notice">É posible que os datos gardados pola versión máis nova non se abran na máis antiga, e a aplicación pode fallar ao iniciar ata que se limpien os seus datos</string>
     <string name="installer_status_shizuku_unsupported">A versión de Shizuku instalada non é compatible</string>
     <string name="installer_action_open_shizuku">Abrir Shizuku</string>
     <string name="installer_hint_generic">A instalación fallou. Tenta de novo ou cambia a un instalador diferente</string>
     <string name="installer_hint_conflict_system">Hai instalada unha aplicación de sistema con este nome de paquete, e as aplicacións de sistema non se poden desinstalar. Patchéaa baixo un nome de paquete propio ou móntaa con root</string>
     <string name="installer_hint_conflict_elsewhere">Hai instalada unha copia desta aplicación sinada diferentemente para outro usuario deste dispositivo ou nun perfil diferente, como un perfil de traballo ou un espazo privado. Tamén pode ser unha desinstalada mantendo os seus datos. Elimina esa copia para continuar</string>
-    <string name="installer_hint_conflict_permissions">Estas aplicacións comparten permisos con esta aplicación e están asinadas de xeito diferente: %s. Desinstáleas ou patchée esta aplicación baixo un nome de paquete propio</string>
+    <string name="installer_hint_conflict_permissions">Estas aplicacións comparten permisos con esta aplicación e están asinadas de xeito diferente: %s. Desinstale estas aplicacións ou parchee esta aplicación baixo un nome de paquete propio</string>
     <string name="installer_hint_conflict_permissions_unremovable">Estas aplicacións comparten permisos con esta aplicación e están asinadas de xeito diferente: %s. Algunhas non poden desinstalarse dende aquí, así que aplica o parche a esta aplicación baixo un nome de paquete propio</string>
     <string name="installer_confirm_notification_title">Confirma a instalación</string>
     <string name="installer_confirm_notification_text">Toca para rematar a instalación da aplicación parcheada</string>
@@ -1321,7 +1321,7 @@ Detalles: %2$s"</string>
     <string name="settings_system_auto_backup_signing_key">Incluir clave de sinaxe</string>
     <string name="settings_system_auto_backup_signing_key_description">Garda a clave que asina as aplicacións modificadas xunto cos axustes</string>
     <string name="settings_system_auto_backup_signing_key_warning_title">Facer unha copia de seguridade da clave de sinaxe?</string>
-    <string name="settings_system_auto_backup_signing_key_warning_message">Calquera que obteña este ficheiro pode asinar actualizacións que se instalen sobre as súas aplicacións modificadas. Mantendo a carpeta privada e compártaa só cos seus propios dispositivos</string>
+    <string name="settings_system_auto_backup_signing_key_warning_message">Calquera que obteña este ficheiro pode asinar actualizacións que se instalen sobre as súas aplicacións modificadas. Manteña a carpeta privada e compártea só cos seus propios dispositivos</string>
     <string name="settings_system_auto_backup_footer">Gardase unha copia cando saes de Morphe despois de cambiar algo. Mántense os %s máis recentes</string>
     <string name="settings_system_auto_backup_failed">Non se puido gardar a última copia de seguridade. Seleccione a carpeta de novo</string>
     <string name="settings_system_import_manager_settings_fail">Fallou a importación das configuracións de Morphe: %s</string>
@@ -1708,7 +1708,7 @@ Detalles: %2$s"</string>
     <string name="onboarding_step_of">%1$s de %2$s</string>
     <string name="onboarding_sources_desc">Xestiona as túas fontes de parches. Cada fonte ofrece parches que poden aplicarse ás túas aplicacións</string>
     <string name="onboarding_other_apps_desc">Fai o patch dunha aplicación que non este na lista, desde un ficheiro APK ou unha aplicación instalada no teu dispositivo</string>
-    <string name="onboarding_add_source_desc">Engade unha orixe de patch desde un enlace ou un ficheiro de paquete de patches</string>
+    <string name="onboarding_add_source_desc">Engade unha orixe de parches desde un enlace ou un ficheiro de paquete de parches</string>
     <string name="onboarding_signing_key_desc">Fai unha copia de seguridade da clave que asina as túas aplicacións parcheadas. Sen ela, só poden actualizarse despois de desinstalalas</string>
     <string name="onboarding_swipe_title">Xestos de deslize</string>
     <string name="onboarding_swipe_desc">Desliza cara á dereita nunha tarxeta de aplicación para ver os seus parches dispoñibles. Desliza cara á esquerda para ocultar a tarxeta da pantalla de inicio</string>
@@ -1716,7 +1716,7 @@ Detalles: %2$s"</string>
     <string name="onboarding_settings_desc">Personaliza Morphe: aparencia, opcións avanzadas e ferramentas do sistema</string>
     <string name="onboarding_sources_patches_desc">Toca para ver todos os parches dispoñibles desta fonte</string>
     <string name="onboarding_sources_version_desc">Toca a versión para ver o rexistro completo de cambios desta fonte</string>
-    <string name="onboarding_sources_apps_desc">Toca para ver as aplicacións que esta orixe parchea e escolle para cal delas ofrece patches</string>
+    <string name="onboarding_sources_apps_desc">Toca para ver as aplicacións que esta orixe parchea e escolle para cal delas ofrece parches</string>
     <string name="onboarding_sources_prerelease_desc">Activa isto para recibir versións de parches pre-lanzamento desta fonte</string>
     <string name="onboarding_appearance_tab_desc">Personaliza o aspecto da aplicación: tema, cor de acento e fondo</string>
     <string name="onboarding_expert_mode_desc">Activa o Modo Experto para desbloquear a selección de parches, opcións personalizadas e outras funcións avanzadas</string>

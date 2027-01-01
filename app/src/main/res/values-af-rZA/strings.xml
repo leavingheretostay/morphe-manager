@@ -193,7 +193,7 @@
     <string name="sources_management_export_patches_failed">Kon nie regstellingslêer uitvoer nie</string>
     <string name="sources_management_failed_to_open_url">Mislukking om URL oop te maak</string>
     <string name="sources_apps">Toepassings</string>
-    <string name="sources_apps_description">Afgemerkte apps kom van hierdie bron. Tik op \'n app om dit uit te los of terug te bring, vee dit om sy patches te sien. \'n App verdwyn van die tuisskerm sodra geen bron dit bring nie, tensy jy dit gepatch het</string>
+    <string name="sources_apps_description">Afgemerkte apps kom van hierdie bron. Tik op \'n app om dit uit te laat of terug te bring, vee dit om sy patches te sien. \'n App verdwyn van die tuisskerm sodra geen bron dit bring nie, tensy jy dit gepatch het</string>
     <string name="sources_apps_brought">Deur hierdie bron gebring</string>
     <string name="sources_apps_left_out">Uitgelaat uit hierdie bron</string>
     <!-- Under an app left out of a source that keeps its home screen card because the user has patched it -->
@@ -1190,7 +1190,7 @@ Die beeld-afmetings moet as volg wees:
     <string name="mount_stock_mismatch_message">Die geïnstalleerde toepassing is nie die oorspronklike een nie. Kies die oorspronklike APK of herinstalleer die standaardweergawe, en probeer dan weer om te Mount</string>
     <string name="mount_downgrade_title">Installeer \'n ouer weergawe?</string>
     <string name="mount_downgrade_message">%1$s %2$s is geïnstalleer. Die montering van hierdie patch installeer die ouer weergawe %3$s daaroor en behou die app-data</string>
-    <string name="mount_downgrade_notice">Data wat deur die nuwer weergawe gestoor is, mag dalk nie in die ouer een oopmaak nie, en die app kan dan by begin vasloop totdat die data skoongemaak is</string>
+    <string name="mount_downgrade_notice">Data wat deur die nuwer weergawe gestoor is, mag dalk nie in die ouer een oopmaak nie, en die app kan dan by die begin vasloop totdat die data skoongemaak is</string>
     <string name="installer_status_shizuku_unsupported">Die geïnstalleerde Shizuku weergawe is nie ondersteun nie</string>
     <string name="installer_action_open_shizuku">Maak Shizuku oop</string>
     <string name="installer_hint_generic">Die installasie het misluk. Probeer weer of skakel oor na \'n ander installer</string>

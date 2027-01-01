@@ -61,7 +61,7 @@
     </plurals>
     <plurals name="expert_mode_hidden_sources_notice">
         <item quantity="one">%s көз жасырылды. Көрсету үшін түртіңіз</item>
-        <item quantity="other">%s көздер жасырылды. Көрсету үшін түртіңіз</item>
+        <item quantity="other">%s көз жасырылды. Көрсету үшін түртіңіз</item>
     </plurals>
     <plurals name="source_count">
         <item quantity="one">%s дереккөз </item>

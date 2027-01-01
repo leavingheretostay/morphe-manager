@@ -76,8 +76,8 @@
     <plurals name="home_apk_availability_hidden_sources">
         <item quantity="one">Zdroj %s je pre túto aplikáciu skrytý. Vyberte aplikáciu na karte Aplikácie a otvorte Zdroje záplat, aby sa zobrazil späť</item>
         <item quantity="few">Zdroje %s sú pre túto aplikáciu skryté. Vyberte aplikáciu na karte Aplikácie a otvorte Zdroje záplat, aby sa zobrazili späť</item>
-        <item quantity="many">Zdroje %s sú pre túto aplikáciu skryté. Vyberte aplikáciu na karte Aplikácie a otvorte Zdroje záplat, aby sa zobrazili späť</item>
-        <item quantity="other">Zdroje %s sú pre túto aplikáciu skryté. Vyberte aplikáciu na karte Aplikácie a otvorte Zdroje záplat, aby sa zobrazili späť</item>
+        <item quantity="many">%s zdrojov je pre túto aplikáciu skrytých. Vyberte aplikáciu na karte Aplikácie a otvorte Zdroje záplat, aby sa zobrazili späť</item>
+        <item quantity="other">%s zdrojov je pre túto aplikáciu skrytých. Vyberte aplikáciu na karte Aplikácie a otvorte Zdroje záplat, aby sa zobrazili späť</item>
     </plurals>
     <plurals name="expert_mode_other_versions_notice">
         <item quantity="one">%s vybraný patch je určený pre iné verzie aplikácie a môže zlyhať</item>
@@ -248,7 +248,7 @@
         <item quantity="one">Zobraziť aplikáciu %s?</item>
         <item quantity="few">Zobraziť aplikácie %s?</item>
         <item quantity="many">Zobraziť aplikácií %s?</item>
-        <item quantity="other">Zobraziť aplikácií %s?</item>
+        <item quantity="other">Zobraziť %s aplikácií?</item>
     </plurals>
     <plurals name="home_app_show_hidden_count">
         <item quantity="one">%s skrytá aplikácia</item>

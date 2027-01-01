@@ -7,7 +7,7 @@
     <string name="home_unpatched_version_installed">تم تثبيت إصدار غير معدل</string>
     <string name="home_app_status_newer_version">تحديث إلى %s</string>
     <string name="home_app_status_newer_patches">تعديلات جديدة</string>
-    <string name="home_app_status_mount_hidden">التصحيح مخفي عن التطبيق</string>
+    <string name="home_app_status_mount_hidden">التعديل مخفي عن التطبيق</string>
     <!-- Mark on the card of an app built for a device other than a phone -->
     <string name="form_factor_tv">TV</string>
     <!-- Named beside the other marks when one app has a build for a phone and for another device -->
@@ -617,8 +617,8 @@
     <string name="home_app_info_not_patched_description">تم استبدال النسخة التي قام Morphe بتعديلها بنسخة بدون تعديلات. قم بتعديلها مرة أخرى لاستعادتها</string>
     <string name="home_app_info_mount_replaced_description">استبدل إصدار آخر التطبيق المُركَّب، لذلك لم يعد التعديل ساريًا. تعمل الاستعادة على إعادة الإصدار المعدل إلى مكانه</string>
     <string name="home_app_info_mount_replaced_by_play_store_description">حدّث Google Play التطبيق المُركَّب، لذلك لم يعد التعديل ساريًا. تعمل الاستعادة على إعادة الإصدار المعدل إلى مكانه. أوقِف التحديث التلقائي له في Google Play لإبقائه معدلًا</string>
-    <string name="home_app_info_mount_hidden">التطبيق مثبت ولكن يعمل بدون تصحيح، لأنه لا يرى التثبيت. أعد تشغيل التطبيق. إذا استمر هذا، قم بإيقاف إلغاء تثبيت الوحدة أو إخفائها للتطبيق في مدير الروت الخاص بك</string>
-    <string name="home_app_info_mount_hidden_by_nomount">التطبيق مثبت ولكنه يفتح بدون تصحيح، لأنه موجود في قائمة استثناءات NoMount. قم بإزالته من القائمة، ثم أعد تشغيل التطبيق</string>
+    <string name="home_app_info_mount_hidden">التطبيق مثبت ولكن يعمل بدون تعديل، لأنه لا يرى التثبيت. أعد تشغيل التطبيق. إذا استمر هذا، قم بإيقاف إلغاء تثبيت الوحدة أو إخفائها للتطبيق في مدير الروت الخاص بك</string>
+    <string name="home_app_info_mount_hidden_by_nomount">التطبيق مثبت ولكنه يفتح بدون تعديل، لأنه موجود في قائمة استثناءات NoMount. قم بإزالته من القائمة، ثم أعد تشغيل التطبيق</string>
     <string name="app_links_title">روابط الويب المدعومة</string>
     <string name="app_links_description">على أندرويد 12+، تُفتح روابط النطاقات المدعومة في متصفحك افتراضيًا ما لم تتم الموافقة عليها</string>
     <string name="app_links_unverified_banner_title">روابط الويب غير الموثَّقة</string>

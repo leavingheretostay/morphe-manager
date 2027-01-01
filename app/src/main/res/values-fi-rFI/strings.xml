@@ -1194,10 +1194,10 @@ Kuvien mittojen on oltava seuraavat:
     <string name="installer_status_shizuku_unsupported">Asennettu Shizuku-versio ei ole tuettu.</string>
     <string name="installer_action_open_shizuku">Avaa Shizuku</string>
     <string name="installer_hint_generic">Asennus epäonnistui. Yritä uudelleen tai vaihda toiseen asennukseen.</string>
-    <string name="installer_hint_conflict_system">Järjestelmäsovellus, jolla on tämä paketin nimi, on asennettu, eikä järjestelmäsovelluksia voida poistaa. Paikkaa se omalla paketin nimellään tai asenna se root-oikeuksilla</string>
+    <string name="installer_hint_conflict_system">Järjestelmäsovellus, jolla on tämä paketin nimi, on asennettu, eikä järjestelmäsovelluksia voida poistaa. Paikkaa se omalla paketin nimellään tai liitä se root-oikeuksilla</string>
     <string name="installer_hint_conflict_elsewhere">Tämän sovelluksen eri tavalla allekirjoitettu kopio on asennettu toiselle tämän laitteen käyttäjälle tai toiseen profiiliin, kuten työprofiiliin tai yksityiseen tilaan. Kyseessä voi olla myös sovellus, joka on poistettu asennuksesta, mutta jonka tiedot on säilytetty. Poista kyseinen kopio jatkaaksesi</string>
     <string name="installer_hint_conflict_permissions">Nämä sovellukset jakavat käyttöoikeuksia tämän sovelluksen kanssa ja niillä on eri allekirjoitus: %s. Poista ne tai paikkaa tämä sovellus omalla paketin nimellään</string>
-    <string name="installer_hint_conflict_permissions_unremovable">Nämä sovellukset jakavat käyttöluvat tämän sovelluksen kanssa ja on allekirjoitettu eri tavalla: %s. Joitakin ei voida poistaa täältä, joten paikkaa tämä sovellus omalla paketinimellään</string>
+    <string name="installer_hint_conflict_permissions_unremovable">Nämä sovellukset jakavat käyttöoikeuksia tämän sovelluksen kanssa ja niillä on eri allekirjoitus: %s. Joitakin ei voida poistaa täältä, joten paikkaa tämä sovellus omalla paketin nimellään</string>
     <string name="installer_confirm_notification_title">Vahvista asennus</string>
     <string name="installer_confirm_notification_text">Napauta viimeistelläksesi paikatun sovelluksen asennuksen</string>
     <string name="installer_reopen">Avaa asennusohjelma</string>

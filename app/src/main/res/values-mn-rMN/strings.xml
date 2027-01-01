@@ -597,7 +597,7 @@ APK-г хаанаас авахыг сонгоно уу"</string>
     <string name="home_app_info_patches_replace_fail">Патчуудыг импортлох үйлдэл амжилтгүй боллоо: %s</string>
     <string name="home_app_info_repatch_no_original_apk">Эх APK олдсонгүй. Энэхүү апп-ыг дахин патчлах боломжгүй</string>
     <string name="home_app_info_original_package_name">Анхны багцын нэр</string>
-    <string name="home_app_info_applied_patches">Хэрэглэсэн засварууд</string>
+    <string name="home_app_info_applied_patches">Хэрэглэсэн патчууд</string>
     <string name="home_app_info_patch_source_used">Патчийн эх сурвалж ашиглагдсан</string>
     <string name="home_app_info_install_type_custom_installer">Тусгай суулгагч</string>
     <string name="home_app_info_install_type_system_installer">Системийн суулгагч</string>
@@ -796,7 +796,7 @@ APK-г хаанаас авахыг сонгоно уу"</string>
     <!-- "bytecode" can be translated from "the app code" -->
     <string name="patcher_message_14">Апп-ын кодтой эвтэйхэн тохиролцож байна… 🤝</string>
     <!-- Space flight communications callout. -->
-    <string name="patcher_message_15">Бүх систем хэвийн… засварын чиглэл тогтвортой байна… 🚀</string>
+    <string name="patcher_message_15">Бүх систем хэвийн… патчлалтын чиглэл тогтвортой байна… 🚀</string>
     <string name="patcher_message_16">Дижитал нимбэгнээс шүүс шахаж байгаа мэт нэмэлт эрчим хүч гаргаж байна… 🍋</string>
     <string name="patcher_message_17">Аппликейшнийг шинэ, илүү сайжруулсан хувилбараа хүлээн зөвшөөрөхөд нь уриалан дэмжиж байна… 🌱</string>
     <!-- Quantum physics (box emoji is a reference to Schrödinger's cat). -->
@@ -926,7 +926,7 @@ APK-г хаанаас авахыг сонгоно уу"</string>
     <string name="settings_appearance_glass_frosted">Бүрсгэр</string>
     <!-- Clear glass that bends what is behind it at its edges, like a drop of water -->
     <string name="settings_appearance_glass_liquid">Шингэн</string>
-    <string name="settings_appearance_glass_liquid_description">Гарчиг, хэрхэм, панел доор гүйлгэж буй зүйлсийг линз шиг хотойлгоно</string>
+    <string name="settings_appearance_glass_liquid_description">Гарчиг, хэвтээ зурвас, панел доор гүйлгэж буй зүйлсийг линз шиг хотойлгоно</string>
     <string name="settings_appearance_blur_description">Толгой хэсэг, хэвтээ зурвас болон панел доор гүйлгэгдэх хэсгийг бүдгэрүүлнэ</string>
     <!-- Settings - Appearance Tab - Language Selector -->
     <string name="settings_appearance_app_language">Аппликейшны хэл</string>
@@ -1026,7 +1026,7 @@ APK-г хаанаас авахыг сонгоно уу"</string>
     <string name="settings_auto_updates_check_only_description">Боломжтой шинэчлэлтүүдийг харуулах бөгөөд та дарж татаж авна</string>
     <string name="settings_auto_updates_off">Шалгахгүй</string>
     <string name="settings_auto_updates_off_description">Зөвхөн татаж шинэчлэх үед шалгана</string>
-    <string name="settings_advanced_updates_background_notifications">Арын горимд шинэчлэгдэх мэдэгдэл</string>
+    <string name="settings_advanced_updates_background_notifications">Арын горимын шинэчлэлтийн мэдэгдэл</string>
     <string name="settings_advanced_updates_background_notifications_description">Арын горимд тогтмол шинэчлэлт шалгаж, бэлэн болмогц мэдэгдэнэ</string>
     <string name="settings_advanced_updates_background_notifications_description_fcm">Апп хаалттай байсан ч шинэ хувилбаруудын push мэдэгдлийг хүлээн авах</string>
     <string name="settings_system_notifications_categories">Мэдэгдлийн ангилал</string>
@@ -1195,7 +1195,7 @@ morphe_header_custom_dark.png
     <string name="installer_action_open_shizuku">Shizuku-г нээх</string>
     <string name="installer_hint_generic">Суурилуулалт амжилтгүй боллоо. Дахин оролдох эсвэл өөр суурилуулагч сонгоно уу</string>
     <string name="installer_hint_conflict_system">Энэхүү багцын нэртэй систем апп суурилуулагдсан бөгөөд систем апп-ыг устгах боломжгүй. Үүнийг өөрийн гэсэн багцын нэрээр пачлах эсвэл root-оор mount хийнэ үү</string>
-    <string name="installer_hint_conflict_elsewhere">Энэхүү аппликейшний өөр гарын үсэгтэй хувилбар нь энэ төхөөрөмжийн өөр хэрэглэгчид эсвэл ажлын профайл, хувийн орон зэрэг өөр профайл дээр суулгасан байна. Мөн өгөгдлийг нь хадгалсан хэвээр устгасан хувилбар байж болно. Үргэлжлүүлэхийн тулд тухайн хувилбарыг устгана уу</string>
+    <string name="installer_hint_conflict_elsewhere">Энэ аппликейшний өөр гарын үсэгтэй хуулбар нь энэ төхөөрөмжийн өөр хэрэглэгч дээр эсвэл ажлын профайл, хувийн орон зэрэг өөр профайл дээр суулгагдсан байна. Мөн өгөгдлийг нь хадгалсан хэвээр устгасан хуулбар байж болно. Үргэлжлүүлэхийн тулд тэр хуулбарыг устгана уу</string>
     <string name="installer_hint_conflict_permissions">Эдгээр апп-ууд нь энэ апп-тай эрхээ хуваалцдаг бөгөөд өөр гарын үсэгтэй байна: %s. Тэдгээрийг устгах, эсвэл энэ апп-ыг өөрийн гэсэн багцын нэрээр пачлана уу</string>
     <string name="installer_hint_conflict_permissions_unremovable">Эдгээр аппликейшнүүд нь энэхүү апп-тай зөвшөөрлүүдийг хуваалцсан боловч өөрөөр гарын үсэг зурсан байна: %s. Заримыг эндээс устгах боломжгүй тул энэ апп-ыг өөрийн гэсэн багцын нэрээр патч хийнэ үү</string>
     <string name="installer_confirm_notification_title">Суурилуулалтыг баталгаажуулах</string>
@@ -1319,9 +1319,9 @@ morphe_header_custom_dark.png
     <string name="settings_system_auto_backup_folder_failed">Энэ хавтсыг ашиглах боломжгүй: %s</string>
     <string name="settings_system_auto_backup_interval">Нөөцлөлтийн давтамж</string>
     <string name="settings_system_auto_backup_signing_key">Гарын үсгийн түлхүүрийг багтаах</string>
-    <string name="settings_system_auto_backup_signing_key_description">Тохиргооны хажууд патч хийгдсэн апп-уудыг гарын үсгийн түлхүүрийг хадгална</string>
+    <string name="settings_system_auto_backup_signing_key_description">Патчлагдсан апп-уудад гарын үсэг зурдаг түлхүүрийг тохиргооны хамт хадгална</string>
     <string name="settings_system_auto_backup_signing_key_warning_title">Гарын үсгийн түлхүүрийг нөөцлөх үү?</string>
-    <string name="settings_system_auto_backup_signing_key_warning_message">Энэ файлыг олж авсан хэн бүхэн таны патч хийгдсэн апп-уудын дээрээс суулгах шинэчлэлтүүдийг гарын үсэг зурж болно. Хавтсыг нууцалж, зөвхөн өөрийн төхөөрөмжүүдтэйгээ хуваалцаарай</string>
+    <string name="settings_system_auto_backup_signing_key_warning_message">Энэ файлыг олж авсан хэн бүхэн таны патчлагдсан апп-уудын дээр суулгагдах шинэчлэлтэд гарын үсэг зурж чадна. Хавтсыг нууцлаж, зөвхөн өөрийн төхөөрөмжүүдтэйгээ хуваалцаарай</string>
     <string name="settings_system_auto_backup_footer">Ямар нэг зүйлийг өөрчилсний дараа Morphe-ээс гарах үед хуулбар хадгалагдана. Хамгийн сүүлийн %s хуулбарыг хадгална</string>
     <string name="settings_system_auto_backup_failed">Сүүлийн нөөцлөлтийг хадгалах боломжгүй боллоо. Хавтсыг дахин сонгоно уу</string>
     <string name="settings_system_import_manager_settings_fail">Morphe тохиргоог импортлоход алдаа гарлаа: %s</string>

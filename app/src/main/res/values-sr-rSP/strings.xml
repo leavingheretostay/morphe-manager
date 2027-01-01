@@ -221,7 +221,7 @@
     <string name="sources_management_source_blocked_badge">Блокиран</string>
     <string name="sources_management_metadata_unavailable">Метаподаци нису доступни</string>
     <string name="sources_management_bundle_missing_badge">Није преузето</string>
-    <string name="sources_management_metadata_unavailable_hint">Најновије издање није могло бити проверено. Крпљење помоћу инсталираног пакета и даље ради, а следећа провера ажурирања ће покушати поново</string>
+    <string name="sources_management_metadata_unavailable_hint">Најновије издање није могло бити проверено. Закрпљивање помоћу инсталираног пакета и даље ради, а следећа провера ажурирања ће покушати поново</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Пакет закрпа није могао да се преузме. УРЛ адреса извора може бити неисправна или датотека не постоји</string>
     <string name="sources_management_metadata_unavailable_hint_missing_editable">Пакет за закрпљивање није могао да се преузме. URL извора може бити нетачан или датотека не постоји. Додирните да га промените</string>
     <string name="sources_management_awaits_download_hint">Скуп закрпки још није преузет. Додирните да га преузмете</string>
@@ -559,7 +559,7 @@
     <string name="batch_patch_policy_install_mount">Инсталирај или монтирај када заврши</string>
     <string name="batch_patch_policy_install_mount_description">Инсталира или монтира сваку закрпљену апликацију након завршетка реда. Искључено оставља APK датотеке на овом екрану</string>
     <!-- Label of a footer button beside "Close". Keep it short, a longer one moves the buttons onto two rows -->
-    <string name="batch_patch_start">Почетак</string>
+    <string name="batch_patch_start">Покрени</string>
     <string name="batch_patch_stop_title">Заустави групно печење?</string>
     <string name="batch_patch_stop_description">Тренутна апликација и остатак реда ће бити отказани</string>
     <!-- Label of a footer button beside "Done". Keep it short, a longer one moves the buttons onto two rows -->
@@ -955,7 +955,7 @@
     <string name="home_swipe_queue_description">Додаје апликацију у ред за групно обраду, који чека на почетном екрану док га не покренете</string>
     <string name="home_swipe_open_description">Отвора апликацију ако је инсталирана</string>
     <string name="home_swipe_reinstall_description">Поново инсталира сачувани патчировани APK након што је апликација била деинсталирана</string>
-    <string name="home_swipe_sources_description">Бира које изворе ће патчовати апликацију</string>
+    <string name="home_swipe_sources_description">Бира који извори ће закрпити апликацију</string>
     <string name="home_swipe_hide_description">Сакрива картицу са почетног екрана</string>
     <string name="home_swipe_delete_description">Брише патчовану апликацију са уређаја и из Morphe</string>
     <string name="home_swipe_switch_page_description">Пребацује на следећу страницу, као што то чини превлачење поред картица</string>

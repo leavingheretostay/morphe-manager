@@ -193,7 +193,7 @@
     <string name="sources_management_export_patches_failed">პატჩების ფაილის ექსპორტი ვერ მოხერხდა</string>
     <string name="sources_management_failed_to_open_url">URL-ის გახსნა ვერ მოხერხდა</string>
     <string name="sources_apps">აპლიკაციები</string>
-    <string name="sources_apps_description">მონიშნული აპლიკაციები მოდის ამ წყაროდან. შეეხეთ აპლიკაციას მის გამოსატოვებლად ან დასაბრუნებლად, გადასვით მის სანახავად პატჩების. აპლიკაცია, რომელსაც არ აქვს წყარო, ტოვებს მთავარ ეკრანს, თუ მას არ დააპატჩეთ</string>
+    <string name="sources_apps_description">მონიშნული აპლიკაციები მოდის ამ წყაროდან. შეეხეთ აპლიკაციას მის გამოსატოვებლად ან დასაბრუნებლად, გადასვით მისი პატჩების სანახავად. აპლიკაცია, რომელსაც არ აქვს წყარო, ტოვებს მთავარ ეკრანს, თუ მას არ დააპატჩეთ</string>
     <string name="sources_apps_brought">ამ წყაროს მიერ დამატებული</string>
     <string name="sources_apps_left_out">გამოტოვებულია ამ წყაროსგან</string>
     <!-- Under an app left out of a source that keeps its home screen card because the user has patched it -->
@@ -827,7 +827,7 @@
     <string name="install_ignore_signature">ინსტალაცია მაინც</string>
     <string name="install_ignore_signature_description">ინახავს აპლიკაციის მონაცემებს, მაგრამ მუშაობს მხოლოდ იმ შემთხვევაში, თუ root მოდული თიშავს Android-ის ხელმოწერის ვერიფიკაციას</string>
     <string name="uninstall_app_fail">აპლიკაციის წაშლა ვერ მოხერხდა: %s</string>
-    <string name="uninstall_app_unverified">დატოვებულია ადგილზე: Morphe-მა ვერ შეძლო დაადასტურებინა, რომ დაინსტალირებული აპლიკაცია არის ის ვერსია, რომელიც მან დაპატჩა</string>
+    <string name="uninstall_app_unverified">დატოვებულია ადგილზე: Morphe-მა ვერ დაადასტურა, რომ დაინსტალირებული აპლიკაცია არის მისი მიერ დაპატჩული ვერსია</string>
     <string name="launch_app_unverified">Morphe-მა ვერ შეძლო დაადასტურებინა, რომ დაინსტალირებული აპლიკაცია არის ის ვერსია, რომელიც მან დაპაჩა</string>
     <string name="uninstall_timeout">წაშლის დრო დასრულდა</string>
     <string name="save_apk_success">APK შენახულია</string>
@@ -1017,7 +1017,7 @@
 პატჩები ამაზე არ მოქმედებს: ჩართეთ წინასწარი პატჩები თითოეული წყაროსთვის პატჩების წყაროების სიაში"</string>
     <!-- How far Morphe keeps itself and its patch sources up to date when it opens. A pull to refresh always checks -->
     <string name="settings_auto_updates">ავტომატური განახლებები</string>
-    <string name="settings_auto_updates_description">რას აკეთებს Morphe განახლებებთან დაკავშირებით გახსნისას. განახლება გვერდის ჩამოსწორებით pull to refresh ყოველთვის ამოწმებს სიახლეებს</string>
+    <string name="settings_auto_updates_description">რას აკეთებს Morphe განახლებებთან დაკავშირებით გახსნისას. გვერდის ჩამოთრევა (pull to refresh) ყოველთვის ამოწმებს სიახლეებს</string>
     <string name="settings_auto_updates_download">გადმოწერეთ ავტომატურად</string>
     <string name="settings_auto_updates_download_description">ამოწმებს განახლებებს Morphe-ის გახსნისას და გადმოწერს პატჩის განახლებებს ნებისმიერ ქსელში</string>
     <string name="settings_auto_updates_wifi_only">გადმოწერა მხოლოდ Wi-Fi-ით</string>
@@ -1048,7 +1048,7 @@
     <!-- Notification content -->
     <string name="notification_bundle_update_title">ხელმისაწვდომია ახალი პატჩები</string>
     <string name="notification_update_text">ვერსია %s მზად არის ჩამოსატვირთად</string>
-    <string name="notification_bundle_update_text_unversioned">დააჭირეთ Morphe-ის გასახსნელად და განსაახლებლად</string>
+    <string name="notification_bundle_update_text_unversioned">დააჭირეთ, რომ გახსნათ Morphe და განაახლოთ</string>
     <string name="notification_permission_dialog_title">შეტყობინებების დაშვება</string>
     <string name="notification_permission_dialog_description">Morphe-ს სჭირდება შეტყობინებების ნებართვა, რათა გაგაფრთხილოთ, როდესაც განახლებები ხელმისაწვდომი იქნება ფონურ რეჟიმში</string>
     <string name="notification_post_patch_dialog_title">გსურთ, რომ შეგატყობინოთ განახლებების ხელმისაწვდომობის შესახებ?</string>

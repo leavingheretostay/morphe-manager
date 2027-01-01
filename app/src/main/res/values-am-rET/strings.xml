@@ -555,7 +555,7 @@
     <string name="batch_patch_policy_install">ሲያልቅ ይጫኑ</string>
     <string name="batch_patch_policy_install_description">ወረፋው እንደተጠናቀቀ እያንዳንዱን ፓች የተደረገ መተግበሪያ ይጭናል። ማጥፋት APKዎችን በዚህ ስክሪን ላይ ያስቀራል</string>
     <string name="batch_patch_policy_mount">ሲጠናቀቅ Mount አድርግ</string>
-    <string name="batch_patch_policy_mount_description">ወረፋው እንደተጠናቀቀ እያንዳንዱን ፓች የተደረገ መተግበሪያ ይጭናል። ማጥፋት APKዎችን በዚህ ስክሪን ላይ ያስቀራል</string>
+    <string name="batch_patch_policy_mount_description">ወረፋው እንደተጠናቀቀ እያንዳንዱን የተስተካከለ መተግበሪያ ይጭናል። ማጥፋት APKዎችን በዚህ ስክሪን ላይ ያስቀራል</string>
     <string name="batch_patch_policy_install_mount">ሲጠናቀቅ ጫን ወይም Mount አድርግ</string>
     <string name="batch_patch_policy_install_mount_description">ወረፋው እንደተጠናቀቀ እያንዳንዱን ፓች የተደረገ መተግበሪያ ይጭናል ወይም ይጭናል። ማጥፋት APKዎችን በዚህ ስክሪን ላይ ያስቀረዋል</string>
     <!-- Label of a footer button beside "Close". Keep it short, a longer one moves the buttons onto two rows -->
@@ -926,7 +926,7 @@
     <string name="settings_appearance_glass_frosted">ደብዘዝ ያለ</string>
     <!-- Clear glass that bends what is behind it at its edges, like a drop of water -->
     <string name="settings_appearance_glass_liquid">ፈሳሽ</string>
-    <string name="settings_appearance_glass_liquid_description">እንደ ሌንስ ከራስጌዎች፣ ስልባዎች እና ፓነሎች በታች የሚንሸራተቱትን ያጠምማል</string>
+    <string name="settings_appearance_glass_liquid_description">እንደ ሌንስ ከራስጌዎች፣ ከአሞሌዎች እና ከፓነሎች በታች የሚንሸራተቱትን ያጠምማል</string>
     <string name="settings_appearance_blur_description">ከርዕሶች፣ ባሮች እና ፓነሎች ስር የሚንሸራተቱን ነገሮች ያብዥል</string>
     <!-- Settings - Appearance Tab - Language Selector -->
     <string name="settings_appearance_app_language">የመተግበሪያ ቋንቋ</string>

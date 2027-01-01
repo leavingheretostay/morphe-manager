@@ -63,8 +63,8 @@
         <item quantity="other">Surse de patch pentru %s de aplicații</item>
     </plurals>
     <plurals name="home_apk_availability_hidden_sources">
-        <item quantity="one">%s sursă este ascunsă pentru această aplicație. Selectați aplicația din fila Aplicații și deschideți Sursa patch-ului pentru a o aduce înapoi</item>
-        <item quantity="few">%s surse sunt ascunse pentru această aplicație. Selectați aplicația din fila Aplicații și deschideți Surse patch-ului pentru a le aduce înapoi</item>
+        <item quantity="one">%s sursă este ascunsă pentru această aplicație. Selectați aplicația din fila Aplicații și deschideți Sursele patch-urilor pentru a o aduce înapoi</item>
+        <item quantity="few">%s surse sunt ascunse pentru această aplicație. Selectați aplicația din fila Aplicații și deschideți Sursele patch-urilor pentru a le aduce înapoi</item>
         <item quantity="other">%s surse sunt ascunse pentru această aplicație. Selectați aplicația din fila Aplicații și deschideți Surse patch-ului pentru a le aduce înapoi</item>
     </plurals>
     <plurals name="expert_mode_other_versions_notice">

@@ -223,8 +223,8 @@
     <string name="sources_management_bundle_missing_badge">Gan íoslódáil</string>
     <string name="sources_management_metadata_unavailable_hint">Níorbh fhéidir an eisiúint is déanaí a sheiceáil. Tá an paisteáil leis an mbeart atá suiteáilte fós ag obair, agus déanfar iarracht eile nuair a sheiceáilfear an chéad nuashonrú eile.</string>
     <string name="sources_management_metadata_unavailable_hint_missing">Níorbh fhéidir an pacáiste paiste a íoslódáil. B’fhéidir go bhfuil an URL foinse mícheart nó nach bhfuil an comhad ann.</string>
-    <string name="sources_management_metadata_unavailable_hint_missing_editable">Níorbh fhéidir an pacáiste paiste a íoslódáil. D’fhéadfadh sé go bhfuil an URL foinse mícheart, nó nach bhfuil an comhad ann. Tapáil air chun é a athrú.</string>
-    <string name="sources_management_awaits_download_hint">Níl an beart paistí íoslódáilte fós. Brúigh chun é a íoslódáil</string>
+    <string name="sources_management_metadata_unavailable_hint_missing_editable">Níorbh fhéidir an beart paistí a íoslódáil. D’fhéadfadh sé go bhfuil an URL foinse mícheart, nó nach bhfuil an comhad ann. Tapáil air chun é a athrú.</string>
+    <string name="sources_management_awaits_download_hint">Níl an beart paistí íoslódáilte fós. Tapáil chun é a íoslódáil</string>
     <string name="sources_management_outdated_manager_badge">Nuashonraigh Morphe</string>
     <string name="sources_management_outdated_manager_hint">Tá an foinse seo tógtha don phaisteoir %1$s, ach tá an paisteoir %3$s san áireamh i Morphe %2$s. Nuashonraigh Morphe chun é a úsáid.</string>
     <string name="sources_management_held_back_badge">Tuairteála</string>
@@ -714,7 +714,7 @@ Ní shuiteálfar an aip phaisteáilte anseo. Roghnaigh APK a tógadh don gléas 
     <string name="patcher_split_step_writing">APK comhcheangailte a scríobh</string>
     <string name="patcher_split_step_finalizing">APK cumasctha á chríochnú</string>
     <string name="patcher_conflict_title">Coinbhleacht pacáiste</string>
-    <string name="patcher_conflict_hint">Tá an app atá suiteáilte sínithe le heochair difriúil, mar sin ní féidir le Android í a nuashonrú. Díshuiteáil í ar dtús. Scriosann sé seo a shonraí</string>
+    <string name="patcher_conflict_hint">Tá an aip atá suiteáilte sínithe le heochair dhifriúil, mar sin ní féidir le Android í a nuashonrú. Díshuiteáil í ar dtús. Scriosann sé seo a shonraí</string>
     <!-- "%1$s" is where the setting is, such as "Settings > Signing key", built from the names on those screens. -->
     <string name="patcher_conflict_other_key_hint">Tá sé cosúil go bhfuil an aip paisteáilte cheana féin, ach le heochair shínithe difriúil. Chun a shonraí a choimeád, iompórtáil an eochair sin i %1$s agus paisteáil arís. Gan an eochair, díshuiteáil an aip ar dtús. Scriosann sé seo a shonraí</string>
     <string name="patcher_conflict_newer_hint">Ní féidir le Android an aip suiteáilte a athsholáthar le leagan níos sean. Paisteáil an leagan céanna nó leagan níos nua chun a shonraí a choimeád, nó díshuiteáil é ar dtús</string>
@@ -951,10 +951,10 @@ Scriosfaidh díshuiteáil gach sonraí aip go buan."</string>
     <string name="home_swipe_switch_page">Athraigh leathanach</string>
     <string name="home_swipe_patches_description">Taispeánann sé na paistí atá ar fáil don aip</string>
     <string name="home_swipe_whats_new_description">Taispeánann sé nótaí an phaistí d\'aip atá paistithe</string>
-    <string name="home_swipe_patch_description">Tosaíonn sé ag paisteáil an aip, nó tógann sé an t-aip arís má tá sé paistithe cheana féin</string>
+    <string name="home_swipe_patch_description">Tosaíonn sé ag paisteáil an aip, nó tógann sé an aip arís má tá sé paisteáilte cheana féin</string>
     <string name="home_swipe_queue_description">Cuireann sé an aip sa scuaine baisc, a fhanann ar an scáileán baile go dtí go gcuireann tú tús leis</string>
     <string name="home_swipe_open_description">Osclaíonn sé an aip má tá sí suiteáilte</string>
-    <string name="home_swipe_reinstall_description">Suiteann sé an APK paistithe atá sábháilte arís tar éis an aip a dhíshuiteáil</string>
+    <string name="home_swipe_reinstall_description">Suiteann sé an APK paisteáilte atá sábháilte arís tar éis an aip a dhíshuiteáil</string>
     <string name="home_swipe_sources_description">Roghnaíonn sé na foinsí a phaisteálann an aip</string>
     <string name="home_swipe_hide_description">Folaíonn sé an cárta ón scáileán baile</string>
     <string name="home_swipe_delete_description">Scriosann sé an aip phaisteáilte ón ngléas agus ó Morphe</string>
@@ -1184,7 +1184,7 @@ Caithfidh toisí na n-íomhánna a bheith mar seo a leanas:
     <string name="installer_status_shizuku_permission">Tabhair cead do Morphe ón aip Shizuku</string>
     <string name="installer_mount_warning_install">Tá mód paiste socraithe ar fheistiú fréimhe. Níor suiteáladh an aip shábháilte seo trí úsáid a bhaint as feistiú.</string>
     <string name="mount_version_mismatch_message">Ní hionann leagan stoic an aip (%2$s) agus an leagan paisteáilte den aip (%1$s). Suiteáil an leagan stoic comhoiriúnach, agus déan iarracht arís</string>
-    <string name="mount_stock_restore_failed_message">Dhiúltaigh Android don APK bunaidh sábháilte. Suiteáil an leagan stoic comhoiriúnach, ansin déan iarracht an Ceangail arís.</string>
+    <string name="mount_stock_restore_failed_message">Dhiúltaigh Android don APK bunaidh sábháilte. Suiteáil an leagan stoic comhoiriúnach, ansin bain triail arís as Ceangail.</string>
     <string name="mount_stock_mismatch_message">Ní hé an bunleagan an aip atá suiteáilte. Roghnaigh an bun-APK nó athshuiteáil an leagan bunaidh, agus ansin déan iarracht \'Mount\' a dhéanamh arís.</string>
     <string name="mount_downgrade_title">Leagan níos sine a shuiteáil?</string>
     <string name="mount_downgrade_message">Tá %1$s %2$s suiteáilte. Má chuirtear an paiste seo i bhfeidhm, suiteálfar an leagan níos sine, %3$s, ina áit, agus coimeádfar sonraí an aip</string>
@@ -1193,7 +1193,7 @@ Caithfidh toisí na n-íomhánna a bheith mar seo a leanas:
     <string name="installer_action_open_shizuku">Oscail Shizuku</string>
     <string name="installer_hint_generic">Theip ar an suiteáil. Bain triail eile as nó aistrigh go suiteálaí eile</string>
     <string name="installer_hint_conflict_system">Tá aip chórais leis an ainm pacáiste seo suiteáilte, agus ní féidir aipeanna córais a dhíshuiteáil. Cuir paiste i bhfeidhm uirthi faoina hainm pacáiste féin, nó gléas í le pribhléidí fréimhe.</string>
-    <string name="installer_hint_conflict_elsewhere">Tá cóip den aip seo, atá sínithe ar bhealach difriúil, suiteáilte i bpróifíl eile don úsáideoir eile seo den ghléas, nó i bpróifíl eile, mar shampla próifíl oibre nó spás príobháideach. D’fhéadfadh sé a bheith ina aip a díshuiteáladh freisin, ach a sonraí fós á gcoimeád. Bain an chóip sin chun leanúint ar aghaidh</string>
+    <string name="installer_hint_conflict_elsewhere">Tá cóip den aip seo, atá sínithe ar bhealach difriúil, suiteáilte ag úsáideoir eile den ghléas seo nó i bpróifíl eile, mar shampla próifíl oibre nó spás príobháideach. D’fhéadfadh sé a bheith ina aip a díshuiteáladh freisin, ach a sonraí fós á gcoimeád. Bain an chóip sin chun leanúint ar aghaidh</string>
     <string name="installer_hint_conflict_permissions">Roinneann na feidhmchláir seo ceadanna leis an bhfeidhmchlár seo agus tá siad sínithe ar bhealach difriúil: %s. Díshuiteáil iad, nó paisteáil an aip seo faoi ainm pacáiste dá chuid féin</string>
     <string name="installer_hint_conflict_permissions_unremovable">Roinneann na feidhmchláir seo ceadanna leis an bhfeidhmchlár seo agus tá síniú difriúil acu: %s. Ní féidir cuid acu a dhíshuiteáil ón áit seo; dá bhrí sin, cuir paiste i bhfeidhm ar an bhfeidhmchlár seo faoina ainm pacáiste féin.</string>
     <string name="installer_confirm_notification_title">Deimhnigh an tsuiteáil</string>

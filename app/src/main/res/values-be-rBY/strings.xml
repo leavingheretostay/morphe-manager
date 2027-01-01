@@ -448,7 +448,7 @@
     <string name="home_dialog_expected_package">Чаканы пакет</string>
     <string name="home_dialog_selected_package">Выбраны пакет</string>
     <string name="home_outdated_patches_dialog_title">Патчы могуць быць састарэлымі</string>
-    <string name="home_outdated_patches_dialog_message">Даступныя новыя патчы, але яны яшчэ не спампочаны</string>
+    <string name="home_outdated_patches_dialog_message">Даступныя новыя патчы, але яны яшчэ не спампаваны</string>
     <string name="home_outdated_patches_dialog_warning">Патчынг са састарэлымі патчамі можа прывесці да паломкі праграмы</string>
     <string name="home_outdated_patches_dialog_update_and_patch">Абнавіць &amp; патчыць</string>
     <string name="home_low_disk_space_dialog_title">Мала месца на дыску</string>
@@ -547,7 +547,7 @@
     <string name="batch_patch_auto_skip_unverifiable">Не спампувана аўтаматычна, бо спампуваны APK нельга праверыць па подпісе праграмы</string>
     <string name="batch_patch_auto_skip_ignored">Не спампувана аўтаматычна, бо гэтая версія ігнаруецца</string>
     <string name="batch_patch_auto_skip_stock_newer">Не спампувана аўтаматычна, бо для мантавання патрэбна стакавая праграма падтрымліванай версіі, а ўсталяваная версія ноўшая</string>
-    <string name="batch_patch_auto_skip_install_newer">Не спампувана аўтаматычна, бо патчаная праграма на гэтай прыладнасці ноўшая, і Android не можа ўсталяваць старэйшую версію паверх яе</string>
+    <string name="batch_patch_auto_skip_install_newer">Не спампавана аўтаматычна, бо патчаная праграма на гэтай прыладзе ноўшая, і Android не можа ўсталяваць старэйшую версію паверх яе</string>
     <string name="batch_patch_edit_patches">Выберыце патчы</string>
     <string name="batch_patch_state_no_apk">Няма APK</string>
     <string name="batch_patch_state_no_patches">Няма патчаў</string>

@@ -286,7 +286,7 @@
     <string name="sources_patch_expert_badge_tooltip">Uključite %1$s da biste ručno uključili ovu zakrpu</string>
     <!-- Home Screen - Dialog 1: APK Availability -->
     <string name="home_apk_availability_title">Potrebna pomoć pri pronalaženju APK-a?</string>
-    <string name="home_apk_availability_dialog_simple">Da biste patchovali &lt;b&gt;%s&lt;/b&gt;, potrebna je nezakrpljena APK verzija:</string>
+    <string name="home_apk_availability_dialog_simple">Da biste zakrpili &lt;b&gt;%s&lt;/b&gt;, potrebna je nezakrpljena APK verzija:</string>
     <string name="home_apk_availability_dialog_expert">Da biste zakrpili &lt;b&gt;%s&lt;/b&gt;, potrebne su nezakrpljene APK verzije:</string>
     <string name="home_apk_availability_recommended_label">Preporučeno</string>
     <string name="home_apk_availability_unpatched_label">Nezakrpljeno</string>
@@ -734,7 +734,7 @@ Deinstalacija će trajno obrisati sve podatke aplikacije"</string>
     <string name="patcher_incompatible_patcher_title">Ažuriranje je potrebno</string>
     <string name="patcher_incompatible_patcher_description">Izvor &lt;b&gt;%1$s&lt;/b&gt; zahteva patcher &lt;b&gt;%2$s&lt;/b&gt; ili noviji. Ažurirajte Morphe da biste ga koristili</string>
     <string name="patcher_storage_permission_description_api30">Jedna ili više opcija patch-a pokazuju na putanje koje Morphe ne može da čita. Dajte dozvolu za skladište i dodirnite dugme, a zatim će se patching automatski pokrenuti</string>
-    <string name="patcher_storage_permission_description_legacy">Jedan ili više opcija za patching ukazuju na putove koje ne mogu biti pristupiti. Ažurirajte putove u opcijama za patching i pokušajte ponovo</string>
+    <string name="patcher_storage_permission_description_legacy">Jedna ili više opcija za zakrpljivanje ukazuje na putanje kojima ne može da se pristupi. Ažurirajte putanje u opcijama za zakrpljivanje i pokušajte ponovo</string>
     <string name="patcher_storage_permission_grant">Dajte dozvolu za pohranu</string>
     <string name="patcher_storage_permission_denied_warning">Dozvola za pohranu je odbijena. Dopustite ovu putanju da biste je koristili ili premestite fajlove u privatni direktorijum aplikacije</string>
     <string name="patcher_storage_permission_open_settings">Otvori postavke pohrane</string>
@@ -1384,7 +1384,7 @@ Detalji: %2$s"</string>
     <!-- Settings - System Tab - Storage Management - Patched APKs Management -->
     <string name="settings_system_patched_apks_title">Zakrpljeni APK-ovi</string>
     <string name="settings_system_patched_apks_empty">Još nema sačuvanih zakrpljenih APK-ova</string>
-    <string name="settings_system_patched_apks_delete_title">Da li zaista želite da obrišete ovaj zakrpljeni APK?</string>
+    <string name="settings_system_patched_apks_delete_title">Obrisati zakrpljeni APK?</string>
     <string name="settings_system_patched_apks_deleted">Zakrpljeni APK je obrisan</string>
     <string name="settings_system_patched_apks_delete_all_title">Brisati sve popravljene APK-ove?</string>
     <!-- Settings - System Tab - Storage Management - Original APKs Management -->

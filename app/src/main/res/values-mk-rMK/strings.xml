@@ -525,7 +525,7 @@
     <string name="batch_patch_preparing_next">Подготовка на следната апликација…</string>
     <string name="batch_patch_progress_counter">Крпење %1$s од %2$s</string>
     <string name="batch_patch_summary">%1$s закрпени, %2$s неуспешни, %3$s прескокнати</string>
-    <string name="batch_patch_saved_hint">Зачуваните модифицирани APK датотеки се зачувани. Инсталирајте ги сега или подоцна од почетниот екран</string>
+    <string name="batch_patch_saved_hint">Модифицираните APK датотеки се зачувани. Инсталирајте ги сега или подоцна од почетниот екран</string>
     <string name="batch_patch_not_kept_hint">Модифицираните APK не се чуваат. Инсталирајте ги или извезете ги пред да го затворите овој екран</string>
     <string name="batch_patch_multiple_sources">Некои апликации комбинираат модификации од повеќе од еден извор, што може да предизвика конфликти</string>
     <string name="batch_patch_needs_apk">Нема достапен APK, прикачете датотека</string>
@@ -540,7 +540,7 @@
     <string name="batch_patch_accept_signature_done">Сепак е ставено во редот, APK не е верификувано</string>
     <string name="batch_patch_apk_selected">APK избрано</string>
     <string name="batch_patch_auto_download_stopped">Автоматското преземање на APK фајлови е запрено</string>
-    <string name="batch_patch_auto_download_stop">Запри преземање</string>
+    <string name="batch_patch_auto_download_stop">Запри преземања</string>
     <string name="batch_patch_auto_download_kept">APK датотеката преземање за %s не можеше да се користи, па затоа е зачувана претходната</string>
     <string name="batch_patch_auto_skip_unverifiable">Не е преземено автоматски, бидејќи преземениот APK не може да се провери со потписот на апликацијата</string>
     <string name="batch_patch_auto_skip_ignored">Не е преземено автоматски, бидејќи оваа верзија е игнорирана</string>
@@ -865,10 +865,10 @@
     <string name="mini_game_dino_picker_subtitle">Допрете за да прескокнете над кактуси</string>
     <string name="mini_game_dino_tap_to_start">Кликнете за да трчате</string>
     <string name="mini_game_blocks_picker_subtitle">Поклопете ги формите, исчистете ги линиите</string>
-    <string name="mini_game_blocks_tap_to_start">Допрете за да ротираш, прелисти за да се движиш, прелисти надолу за да испуштиш</string>
+    <string name="mini_game_blocks_tap_to_start">Допрете за да ротирате, прелистајте за да се движите, прелистајте надолу за да испуштите</string>
     <string name="mini_game_bricks_picker_subtitle">Одбијте ја топката, пробијте го ѕидот</string>
-    <string name="mini_game_bricks_tap_to_start">Влечи за да нишаниш, допрете за да лансираш</string>
-    <string name="mini_game_miner_picker_subtitle">Допрете за да отвориш, држи за да означиш</string>
+    <string name="mini_game_bricks_tap_to_start">Влечете за да нишанете, допрете за да лансирате</string>
+    <string name="mini_game_miner_picker_subtitle">Допрете за да отворите, држете за да означите</string>
     <string name="mini_game_pairs_picker_subtitle">Преврти ги картичките, најди го парот</string>
     <!-- Settings -->
     <string name="appearance">Изглед</string>
